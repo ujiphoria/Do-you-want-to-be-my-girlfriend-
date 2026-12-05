@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three's Movie - Social Film Diary</title>
+    <meta name="description" content="Koleksi film dan diary sosial kelas XI F-3.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- THEME --- */
+        :root {
+            --bg-body: #F2F2F7;
+            --bg-card: rgba(255, 255, 255, 0.65);
+            --glass-border: rgba(0, 0, 0, 0.08);
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --text-primary: #1c1c1e;
+            --text-secondary: #6b6b72;
+            --blob-1: #E0E7FF;
+            --blob-2: #FAE8FF;
+            --blob-3: #DBEAFE;
+            --input-bg: rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] {
+            --bg-body: #050505;
+            --bg-card: rgba(20, 20, 20, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-bg: rgba(10, 10, 10, 0.8);
+            --text-primary: #ffffff;
+            --text-secondary: #9a9aa0;
+            --blob-1: #1a1a1a;
+            --blob-2: #111111;
+            --blob-3: #0f0f0f;
+            --input-bg: rgba(30, 30, 30, 0.8);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            margin: 0;
+            overflow-x: hidden;
+            transition: background-color 0.5s ease, color 0.5s ease;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- BACKGROUND --- */
+        .liquid-bg { position: fixed; inset: 0; z-index: -2; overflow: hidden; }
+        .blob {
+            position: absolute; border-radius: 50%;
+            filter: blur(90px); opacity: 0.6;
+            transition: background 1s ease;
+            animation: floatBlob 25s infinite alternate ease-in-out;
+        }
+        .blob-1 { top: -20%; left: -20%; width: 60vw; height: 60vw; background: var(--blob-1); }
+        .blob-2 { bottom: -20%; right: -20%; width: 70vw; height: 70vw; background: var(--blob-2); animation-delay: -5s; }
+        .blob-3 { top: 40%; left: 30%; width: 50vw; height: 50vw; background: var(--blob-3); animation-delay: -10s; }
+        @keyframes floatBlob { 0% { transform: translate(0,0) scale(1); } 100% { transform: translate(20px,40px) scale(1.05); } }
+
+        /* --- GLASS --- */
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(40px); -webkit-backdrop-filter: blur(40px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 20px 50px -10px rgba(0,0,0,0.1);
+            transition: background 0.5s ease, border-color 0.5s ease;
+        }
+        .glass-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            transition: all 0.3s ease;
+        }
+        @media (hover: hover) {
+            .glass-card:hover {
+                border-color: var(--text-primary);
+                transform: translateY(-10px) scale(1.02);
+                z-index: 10;
+                box-shadow: 0 20px 40px -5px rgba(0,0,0,0.4), 0 0 25px var(--glass-border), 0 0 15px var(--text-secondary);
+            }
+        }
+        .glass-card:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 3px; }
+
+        /* --- HEADLINE --- */
+        .mega-headline {
+            font-family: 'Space Grotesk', sans-serif;
+            letter-spacing: -0.02em; text-transform: uppercase; font-weight: 900;
+            font-size: clamp(3rem, 10vw, 8rem); line-height: 0.9; position: relative;
+            background: linear-gradient(to right, var(--text-primary) 0%, var(--text-secondary) 25%, var(--text-primary) 50%, var(--text-secondary) 75%, var(--text-primary) 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+            animation: shine 6s linear infinite;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            cursor: default;
+        }
+        .mega-headline:hover { letter-spacing: 0.05em; transform: scale(1.02); }
+        @keyframes shine { to { background-position: 200% center; } }
+        [data-theme="dark"] .mega-headline {
+            background: linear-gradient(to right, #ffffff 0%, #9ca3af 20%, #ffffff 40%, #7c3aed 60%, #ffffff 80%, #ffffff 100%);
+            background-size: 200% auto; -webkit-background-clip: text; background-clip: text;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.8));
+        }
+
+        /* --- UI --- */
+        .ios-input {
+            background: var(--input-bg); border: 1px solid var(--glass-border);
+            border-radius: 12px; color: var(--text-primary); padding: 14px; width: 100%;
+            font-size: 16px; transition: all 0.3s;
+        }
+        .ios-input:focus { outline: none; border-color: var(--text-primary); }
+        .ios-btn {
+            background: var(--text-primary); color: var(--bg-body); font-weight: 700;
+            padding: 14px 30px; border-radius: 30px; letter-spacing: 1px;
+            transition: transform 0.2s, opacity 0.2s; border: none; cursor: pointer; text-transform: uppercase; font-size: 0.8rem;
+        }
+        .ios-btn:active { transform: scale(0.96); }
+        .ios-btn:disabled { opacity: .5; cursor: wait; }
+        .ios-btn-ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--glass-border); }
+
+        .chip {
+            font-size: 11px; font-weight: 600; letter-spacing: .04em; padding: 6px 12px; border-radius: 999px;
+            border: 1px solid var(--glass-border); color: var(--text-secondary); background: var(--bg-card);
+            cursor: pointer; white-space: nowrap; transition: all .2s;
+        }
+        .chip:hover { color: var(--text-primary); border-color: var(--text-primary); }
+        .chip.active { background: var(--text-primary); color: var(--bg-body); border-color: var(--text-primary); }
+        .ios-select {
+            background: var(--input-bg); border: 1px solid var(--glass-border); color: var(--text-primary);
+            border-radius: 12px; padding: 10px 12px; font-size: 13px;
+        }
+        .ios-select option { color: #111; }
+
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: var(--text-secondary); border-radius: 4px; }
+        .custom-scroll { scrollbar-width: thin; }
+
+        .hidden { display: none !important; }
+        .fade-out { opacity: 0; visibility: hidden; transition: opacity 0.5s ease; }
+        .poster-aspect { aspect-ratio: 2/3; }
+        .whitespace-pre-line { white-space: pre-line; }
+        .animate-spin-slow { animation: spin 6s linear infinite; }
+        .icon-spin { animation: spin 0.5s ease-in-out; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @keyframes scrollText { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        @keyframes popIn { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+        .pop-in { animation: popIn .3s ease; }
+
+        .modal-enter { opacity: 0; transform: scale(0.95) translateY(20px); }
+        .modal-enter-active { opacity: 1; transform: scale(1) translateY(0); transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+        .modal-exit { opacity: 0; transform: scale(0.95); transition: all 0.3s ease-in; }
+
+        /* Modal film: selalu kaca gelap */
+        #modal-content {
+            background-color: rgba(0, 0, 0, 0.6) !important;
+            backdrop-filter: blur(50px) saturate(180%); -webkit-backdrop-filter: blur(50px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 0 1px rgba(255,255,255,0.1) inset, 0 25px 50px -12px rgba(0,0,0,0.7);
+            background-image: linear-gradient(to bottom right, rgba(255,255,255,0.05), transparent);
+            border-radius: 32px !important;
+        }
+        .genre-tag { font-size: 10px; background: rgba(255,255,255,.1); padding: 4px 8px; border-radius: 6px; color: #d1d5db; border: 1px solid rgba(255,255,255,.15); text-transform: uppercase; letter-spacing: .05em; }
+
+        #toast {
+            position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
+            background: var(--text-primary); color: var(--bg-body); padding: 10px 18px; border-radius: 999px;
+            font-size: 13px; font-weight: 600; z-index: 300; opacity: 0; pointer-events: none; transition: all .3s; max-width: 90vw; text-align: center;
+        }
+        #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+        /* Performa HP & aksesibilitas */
+        @media (max-width: 640px) {
+            .blob { filter: blur(50px); }
+            #modal-content { backdrop-filter: blur(24px) saturate(150%); -webkit-backdrop-filter: blur(24px) saturate(150%); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .blob, .mega-headline, .animate-spin-slow, .animate-bounce, .animate-pulse, #running-track { animation: none !important; }
+            * { transition-duration: .01ms !important; }
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <div class="liquid-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <!-- WELCOME -->
+    <div id="welcome-screen" class="fixed inset-0 z-[100] flex flex-col justify-center items-center text-center transition-all duration-700 bg-[var(--bg-body)]">
+        <div class="mb-8 relative">
+            <div class="w-24 h-24 rounded-full bg-[var(--text-primary)] blur-[60px] absolute inset-0 opacity-20 animate-pulse"></div>
+            <i class="fas fa-film text-6xl text-[var(--text-primary)] relative z-10 animate-bounce" aria-hidden="true"></i>
+        </div>
+        <p class="text-4xl md:text-6xl font-black tracking-tighter text-[var(--text-primary)] uppercase font-['Space_Grotesk']">Three's Movie</p>
+        <div class="mt-8 flex gap-2 justify-center" aria-hidden="true">
+            <div class="w-2 h-2 bg-[var(--text-primary)] rounded-full animate-bounce" style="animation-delay: 0s"></div>
+            <div class="w-2 h-2 bg-[var(--text-primary)] rounded-full animate-bounce" style="animation-delay: 0.2s"></div>
+            <div class="w-2 h-2 bg-[var(--text-primary)] rounded-full animate-bounce" style="animation-delay: 0.4s"></div>
+        </div>
+    </div>
+
+    <!-- AUTH / PROFIL -->
+    <div id="auth-modal" class="fixed inset-0 z-[120] hidden items-center justify-center px-4 bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <div class="glass-panel p-8 md:p-10 rounded-[32px] w-full max-w-sm text-center relative pop-in">
+            <button id="auth-close" aria-label="Tutup" class="absolute top-4 right-4 w-9 h-9 rounded-full border border-[var(--glass-border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center justify-center">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div id="auth-out">
+                <h2 id="auth-title" class="text-xl font-bold mb-3 text-[var(--text-primary)] tracking-wide uppercase">Masuk</h2>
+                <p class="text-sm text-[var(--text-secondary)] mb-8 leading-relaxed">Masuk dengan Google supaya ulasan, like, dan watchlist-mu tersimpan atas namamu sendiri.</p>
+                <button id="btn-google" class="ios-btn w-full flex items-center justify-center gap-3">
+                    <i class="fab fa-google"></i> Lanjut dengan Google
+                </button>
+                <p class="text-[10px] text-[var(--text-secondary)] mt-4">Kamu tetap bisa menjelajah koleksi tanpa masuk.</p>
+            </div>
+
+            <div id="auth-in" class="hidden">
+                <h2 class="text-xl font-bold mb-6 text-[var(--text-primary)] tracking-wide uppercase">Profil Penonton</h2>
+                <div class="relative mx-auto w-fit mb-6">
+                    <button id="avatar-pick" aria-label="Ganti foto profil" class="w-[110px] h-[110px] rounded-full border-2 border-[var(--glass-border)] p-1 transition hover:border-[var(--text-primary)]">
+                        <img id="auth-avatar" alt="Foto profil" class="w-full h-full rounded-full object-cover">
+                    </button>
+                    <div class="absolute bottom-0 right-0 bg-[var(--text-primary)] text-[var(--bg-body)] w-8 h-8 rounded-full flex items-center justify-center shadow-lg pointer-events-none">
+                        <i class="fas fa-camera text-xs"></i>
+                    </div>
+                </div>
+                <input type="file" id="avatar-file" accept="image/*" class="hidden">
+                <label for="auth-name" class="sr-only">Nama tampilan</label>
+                <input type="text" id="auth-name" class="ios-input mb-5 text-center" placeholder="Nama tampilan" maxlength="20" autocomplete="off">
+                <div class="flex gap-3">
+                    <button id="btn-save-profile" class="ios-btn flex-1">Simpan</button>
+                    <button id="btn-logout" class="ios-btn ios-btn-ghost">Keluar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav class="fixed top-4 md:top-6 left-0 right-0 z-50 flex justify-center px-3 md:px-4" aria-label="Navigasi utama">
+        <div class="relative w-full max-w-2xl bg-[var(--glass-bg)] backdrop-blur-xl border border-[var(--glass-border)] rounded-full p-2 flex items-center justify-between shadow-2xl">
+            <div class="absolute left-4 top-1/2 -translate-y-1/2 w-20 h-20 bg-purple-500/20 blur-[30px] rounded-full pointer-events-none"></div>
+
+            <button class="flex items-center gap-3 pl-2 text-left" id="nav-home" aria-label="Kembali ke atas">
+                <span class="w-10 h-10 rounded-full bg-[#7c3aed] flex items-center justify-center shadow-lg shadow-purple-500/30 text-white shrink-0">
+                    <i class="fas fa-play text-xs ml-0.5"></i>
+                </span>
+                <span class="flex flex-col justify-center">
+                    <span class="font-bold text-sm tracking-widest text-[var(--text-primary)] uppercase font-['Space_Grotesk'] leading-none">Three's Movie</span>
+                    <span class="text-[9px] text-[var(--text-secondary)] tracking-wider font-mono mt-0.5">SOCIAL DIARY</span>
+                </span>
+            </button>
+
+            <div class="flex items-center gap-1.5 bg-[var(--bg-body)] rounded-full p-1 pl-2 border border-[var(--glass-border)] shadow-inner relative">
+                <div class="relative">
+                    <button id="btn-bell" aria-label="Notifikasi" class="hidden w-8 h-8 rounded-full text-[var(--text-secondary)] hover:text-[var(--text-primary)] items-center justify-center">
+                        <i class="far fa-bell text-sm"></i>
+                    </button>
+                    <span id="bell-badge" class="hidden absolute -top-0.5 -right-0.5 min-w-[16px] h-4 px-1 rounded-full bg-red-500 text-white text-[9px] font-bold items-center justify-center pointer-events-none"></span>
+                </div>
+
+                <button id="btn-profile" class="flex items-center gap-2 rounded-full pr-1" aria-label="Profil atau masuk">
+                    <span class="flex flex-col items-end mr-0.5">
+                        <span id="nav-username" class="font-bold text-xs text-[var(--text-primary)] leading-none">Masuk</span>
+                        <span id="nav-sub" class="text-[8px] text-[var(--text-secondary)] uppercase mt-0.5">Google</span>
+                    </span>
+                    <span class="relative">
+                        <img id="nav-avatar" alt="" class="w-8 h-8 rounded-full object-cover border border-[var(--glass-border)]">
+                        <span id="nav-online" class="hidden absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 border-2 border-[var(--bg-body)] rounded-full"></span>
+                    </span>
+                </button>
+
+                <span class="w-px h-6 bg-[var(--glass-border)] mx-0.5"></span>
+
+                <button id="btn-theme" aria-label="Ganti tema" class="w-8 h-8 rounded-full bg-[var(--text-primary)] text-[var(--bg-body)] flex items-center justify-center hover:scale-110 transition-transform shadow-md">
+                    <i id="theme-icon" class="fas fa-moon text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Panel notifikasi -->
+            <div id="notif-panel" class="hidden absolute right-0 top-[calc(100%+10px)] w-[min(92vw,340px)] glass-panel rounded-2xl p-3 pop-in max-h-[60vh] overflow-y-auto custom-scroll">
+                <div class="flex items-center justify-between px-2 pb-2 border-b border-[var(--glass-border)]">
+                    <span class="text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]">Notifikasi</span>
+                    <button id="btn-readall" class="text-[10px] text-[var(--text-secondary)] hover:text-[var(--text-primary)] uppercase tracking-wider">Tandai dibaca</button>
+                </div>
+                <div id="notif-list" class="pt-2 space-y-1"></div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-10 flex-grow max-w-7xl">
+
+        <header class="text-center py-16 md:py-24 relative overflow-hidden">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent to-[var(--text-secondary)]"></div>
+            <h1 class="mega-headline mb-4">THREE'S MOVIE</h1>
+            <div class="flex items-center justify-center gap-4 text-xs font-mono tracking-[0.3em] text-[var(--text-secondary)] uppercase">
+                <span>Cinema</span>
+                <span class="w-1 h-1 bg-[var(--text-secondary)] rounded-full"></span>
+                <span>XI F-3</span>
+                <span class="w-1 h-1 bg-[var(--text-secondary)] rounded-full"></span>
+                <span>Diary</span>
+            </div>
+        </header>
+
+        <!-- PENGUMUMAN -->
+        <div id="announcement-banner" class="hidden max-w-2xl mx-auto mb-12 relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+            <div class="glass-panel p-6 rounded-2xl border border-purple-500/30 relative flex items-start gap-4 shadow-2xl">
+                <div class="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center shrink-0 animate-pulse">
+                    <i class="fas fa-bullhorn text-purple-400"></i>
+                </div>
+                <div class="flex-grow min-w-0">
+                    <h2 class="text-[10px] font-bold text-purple-400 uppercase tracking-widest mb-1">Official Announcement</h2>
+                    <p id="announcement-text" class="text-sm text-[var(--text-primary)] leading-relaxed font-medium whitespace-pre-line break-words"></p>
+                    <p id="announcement-date" class="text-[9px] text-[var(--text-secondary)] mt-2 font-mono"></p>
+                </div>
+                <button id="btn-close-announcement" aria-label="Tutup pengumuman" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Tombol & modal admin -->
+        <div id="admin-floating-btn" class="fixed bottom-6 right-6 z-50 hidden">
+            <button id="btn-admin-open" aria-label="Panel owner" class="w-14 h-14 rounded-full bg-gradient-to-tr from-purple-600 to-indigo-600 text-white shadow-lg shadow-purple-500/40 flex items-center justify-center hover:scale-110 transition-transform duration-300 border border-white/20">
+                <i class="fas fa-magic text-xl animate-spin-slow"></i>
+            </button>
+        </div>
+
+        <div id="admin-modal" class="fixed inset-0 z-[110] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+            <div class="glass-panel w-full max-w-md p-8 rounded-3xl border border-purple-500/30 relative">
+                <h3 id="admin-title" class="text-xl font-bold text-[var(--text-primary)] mb-6 flex items-center gap-2">
+                    <i class="fas fa-crown text-yellow-400"></i> Owner Panel
+                </h3>
+                <label for="admin-input-text" class="sr-only">Isi pengumuman</label>
+                <textarea id="admin-input-text" rows="4" maxlength="600" class="ios-input mb-4" placeholder="Tulis pengumuman di sini..."></textarea>
+                <div class="flex gap-3">
+                    <button id="btn-announce-post" class="flex-1 bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-purple-500/20">POSTING</button>
+                    <button id="btn-announce-clear" class="px-4 py-3 bg-red-500/20 hover:bg-red-500/40 text-red-400 rounded-xl border border-red-500/30 transition">HAPUS</button>
+                    <button id="btn-admin-cancel" class="px-4 py-3 bg-[var(--input-bg)] hover:opacity-80 text-[var(--text-primary)] rounded-xl transition">BATAL</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- KOLEKSI -->
+        <section aria-labelledby="koleksi-title">
+            <div class="flex items-center justify-between mb-6 pb-4 border-b border-[var(--glass-border)]">
+                <h2 id="koleksi-title" class="text-[var(--text-primary)] text-sm font-bold tracking-widest uppercase">Koleksi Film &amp; Serial</h2>
+                <span id="count-badge" class="px-3 py-1 rounded border border-[var(--glass-border)] text-[10px] font-bold text-[var(--text-secondary)]">0 JUDUL</span>
+            </div>
+
+            <!-- Pencarian & filter -->
+            <div class="mb-8 space-y-4">
+                <div class="flex flex-col md:flex-row gap-3">
+                    <div class="relative flex-grow">
+                        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-[var(--text-secondary)] text-sm pointer-events-none"></i>
+                        <label for="search-input" class="sr-only">Cari judul, sutradara, atau pemeran</label>
+                        <input id="search-input" type="search" class="ios-input !pl-11" placeholder="Cari judul, sutradara, pemeran..." autocomplete="off">
+                    </div>
+                    <div class="flex gap-3">
+                        <label class="sr-only" for="year-select">Tahun</label>
+                        <select id="year-select" class="ios-select flex-1 md:flex-none"></select>
+                        <label class="sr-only" for="sort-select">Urutkan</label>
+                        <select id="sort-select" class="ios-select flex-1 md:flex-none">
+                            <option value="default">Urutan awal</option>
+                            <option value="imdb">IMDb tertinggi</option>
+                            <option value="crowd">Rating penonton</option>
+                            <option value="year-desc">Terbaru</option>
+                            <option value="year-asc">Terlama</option>
+                            <option value="az">A - Z</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="genre-chips" class="flex gap-2 overflow-x-auto pb-1 custom-scroll" role="group" aria-label="Filter genre"></div>
+            </div>
+
+            <div id="grid-container" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 lg:gap-8"></div>
+            <div id="empty-state" class="hidden text-center py-20 text-[var(--text-secondary)]">
+                <i class="fas fa-film text-4xl mb-4 opacity-40"></i>
+                <p class="text-sm">Tidak ada judul yang cocok.</p>
+            </div>
+        </section>
+
+        <!-- RUNNING REVIEWS -->
+        <section class="mt-32 mb-10" aria-labelledby="running-title">
+            <div class="flex items-center justify-center gap-3 mb-8">
+                <div class="h-px w-12 bg-[var(--glass-border)]"></div>
+                <h2 id="running-title" class="text-sm font-mono uppercase tracking-widest text-[var(--text-secondary)]">Comments Updates</h2>
+                <div class="h-px w-12 bg-[var(--glass-border)]"></div>
+            </div>
+            <div class="glass-panel rounded-xl p-1 overflow-hidden relative border border-[var(--glass-border)]">
+                <div class="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[var(--bg-body)] to-transparent z-10 pointer-events-none"></div>
+                <div class="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-[var(--bg-body)] to-transparent z-10 pointer-events-none"></div>
+                <div class="whitespace-nowrap overflow-hidden py-3">
+                    <div id="running-track" class="inline-flex gap-4" style="animation: scrollText 40s linear infinite">
+                        <div class="text-[var(--text-secondary)] italic px-4 text-xs">Menunggu ulasan terbaru...</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-[var(--glass-border)] py-12 mt-auto bg-[var(--bg-body)] transition-colors duration-500">
+        <div class="text-center space-y-6">
+            <a href="https://www.instagram.com/f3trishua/" target="_blank" rel="noopener noreferrer" aria-label="Instagram f3trishua" class="w-12 h-12 mx-auto border border-[var(--glass-border)] rounded-full flex items-center justify-center text-[var(--text-secondary)] text-xl hover:text-[#E1306C] hover:border-[#E1306C] hover:scale-110 transition-all duration-300 shadow-lg">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <div class="text-[10px] text-[var(--text-secondary)] tracking-[0.2em] uppercase font-mono">
+                <p>&copy; <span id="footer-year">2026</span> THREE'S MOVIE.</p>
+                <p class="mt-2">Created by Uziphoria</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL FILM -->
+    <div id="movie-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-md" id="modal-backdrop"></div>
+
+        <div id="modal-content" class="relative w-full max-w-5xl h-[85vh] overflow-hidden flex flex-col md:flex-row modal-enter">
+            <button id="btn-modal-close" aria-label="Tutup" class="absolute top-5 right-5 z-30 w-10 h-10 rounded-full bg-black/30 border border-white/20 text-white flex items-center justify-center hover:bg-white/20 hover:scale-110 transition duration-300 backdrop-blur-md">
+                <i class="fas fa-times"></i>
+            </button>
+            <button id="btn-share" aria-label="Bagikan film" class="absolute top-5 right-16 z-30 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 flex items-center justify-center hover:bg-blue-500 hover:text-white transition duration-300 backdrop-blur-md">
+                <i class="fas fa-share-alt"></i>
+            </button>
+            <button id="btn-watch" aria-label="Tambah ke watchlist" aria-pressed="false" class="absolute top-5 right-28 z-30 w-10 h-10 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-200 flex items-center justify-center hover:bg-amber-500 hover:text-white transition duration-300 backdrop-blur-md">
+                <i class="far fa-bookmark"></i>
+            </button>
+
+            <div class="w-full md:w-[400px] h-64 md:h-full relative shrink-0">
+                <img id="modal-img" alt="" class="w-full h-full object-cover opacity-85">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent md:bg-gradient-to-r md:from-transparent md:to-black/70"></div>
+
+                <div class="absolute bottom-6 left-6 z-10 space-y-3">
+                    <div>
+                        <div class="text-[10px] font-black text-white/60 tracking-[0.2em] uppercase mb-1">Rating IMDb</div>
+                        <div class="flex items-center gap-2">
+                            <div class="bg-[#F5C518] text-black text-[10px] font-black px-1.5 py-0.5 rounded-[4px]">IMDb</div>
+                            <div class="text-3xl font-bold text-white flex items-center gap-1.5">
+                                <i class="fas fa-star text-[#F5C518] text-xl"></i>
+                                <span id="modal-imdb">0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-[10px] font-black text-white/60 tracking-[0.2em] uppercase mb-1">Rating Penonton</div>
+                        <div id="modal-crowd" class="text-sm text-white font-semibold"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-grow flex flex-col h-full overflow-hidden bg-transparent relative z-20 min-w-0">
+                <div class="absolute top-[-20%] right-[-20%] w-80 h-80 bg-white/5 blur-[100px] rounded-full pointer-events-none mix-blend-overlay"></div>
+
+                <div id="modal-scroll" class="p-8 md:p-10 overflow-y-auto flex-grow custom-scroll space-y-8 relative">
+                    <div>
+                        <h2 id="modal-title" class="text-3xl md:text-5xl font-bold leading-none mb-3 text-white font-['Space_Grotesk'] uppercase pr-28 break-words">Title</h2>
+                        <div class="flex flex-wrap items-center gap-4 text-xs text-gray-300 font-mono tracking-wider uppercase">
+                            <span id="modal-year" class="text-white font-bold"></span>
+                            <span class="text-white/30">/</span>
+                            <span id="modal-director"></span>
+                        </div>
+                        <div id="modal-genre" class="mt-4 flex flex-wrap gap-2"></div>
+                    </div>
+
+                    <p id="modal-synopsis" class="text-gray-200 leading-loose text-sm font-light"></p>
+
+                    <div class="border-t border-white/10 pt-6">
+                        <h3 class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Starring</h3>
+                        <p id="modal-cast" class="text-sm text-white font-medium tracking-wide"></p>
+                    </div>
+
+                    <div class="bg-black/20 rounded-2xl p-6 border border-white/10 backdrop-blur-sm shadow-inner">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest" id="review-heading">Berikan Rating</span>
+                            <div class="flex gap-2 text-xl" id="input-stars" role="radiogroup" aria-label="Rating bintang"></div>
+                        </div>
+                        <label for="review-text" class="sr-only">Ulasan</label>
+                        <textarea id="review-text" rows="2" maxlength="500" class="w-full bg-black/30 border border-white/10 rounded-xl p-4 text-white text-sm focus:outline-none focus:border-white/30 focus:bg-black/40 transition mb-2 placeholder-gray-500 shadow-inner" placeholder="Tulis pendapatmu..."></textarea>
+                        <div class="flex justify-between items-center">
+                            <span id="review-count" class="text-[10px] text-gray-500 font-mono">0/500</span>
+                            <button id="btn-post" class="px-6 py-2 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all duration-300 disabled:opacity-50">
+                                Kirim Ulasan
+                            </button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-6">Komentar Terbaru <span id="comments-count" class="text-gray-500"></span></h3>
+                        <div id="comments-list" class="space-y-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+import {
+    getFirestore, collection, addDoc, onSnapshot, query, where, orderBy, limit,
+    deleteDoc, doc, serverTimestamp, updateDoc, arrayUnion, arrayRemove, setDoc, getDoc, getDocs
+} from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+import {
+    getAuth, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signInWithRedirect, signOut
+} from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+const firebaseConfig = { apiKey: "AIzaSyCNp9zp5rttLA3RzUeiXnFPFniP6h5pFuE", authDomain: "threesmovie.firebaseapp.com", projectId: "threesmovie", storageBucket: "threesmovie.firebasestorage.app", messagingSenderId: "182928045479", appId: "1:182928045479:web:80e632e1cdfd63bd27b282" };
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const auth = getAuth(app);
+
+/* ---------- Helpers ---------- */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DEFAULT_AVATAR = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#3b3b44"/><circle cx="50" cy="38" r="18" fill="#9a9aa0"/><path d="M14 92c4-24 20-34 36-34s32 10 36 34z" fill="#9a9aa0"/></svg>');
+const PH = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300"><rect width="200" height="300" fill="#1f1f24"/><text x="100" y="155" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b6b72">Poster tidak tersedia</text></svg>');
+window.PH = PH;
+const safeUrl = u => (typeof u === 'string' && (u.startsWith('data:image/') || u.startsWith('https://'))) ? u : DEFAULT_AVATAR;
+const fmtDate = ts => { try { return ts && ts.toDate ? ts.toDate().toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }) : ''; } catch { return ''; } };
+const clampRating = n => Math.max(0, Math.min(5, parseInt(n, 10) || 0));
+
+let toastTimer;
+function toast(msg) {
+    const t = $('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+/* ---------- State ---------- */
+let movies = [];
+let user = null;            // { uid, name, avatar }
+let isAdmin = false;
+let watch = new Set();
+let allReviews = [];        // [{id, ...data}]
+let currentId = null;
+let userRating = 0;
+let commentLimit = 15;
+let pendingAvatar = null;
+let lastPost = 0, lastReply = 0;
+let notifs = [];
+let unsubNotif = null;
+const replySubs = {};       // revId -> unsubscribe
+const repliesCache = {};    // revId -> [replies]
+const filters = { q: '', genre: 'Semua', year: 'all', sort: 'default' };
+
+/* ---------- Tema ---------- */
+function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    $('theme-icon').className = t === 'dark' ? 'fas fa-sun text-xs' : 'fas fa-moon text-xs';
+}
+$('btn-theme').addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', next); } catch {}
+    applyTheme(next);
+    const i = $('theme-icon'); i.classList.add('icon-spin'); setTimeout(() => i.classList.remove('icon-spin'), 500);
+});
+$('nav-home').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+/* ---------- Auth ---------- */
+const provider = new GoogleAuthProvider();
+
+async function loginGoogle() {
+    const btn = $('btn-google'); btn.disabled = true;
+    try {
+        await signInWithPopup(auth, provider);
+        closeAuth();
+    } catch (e) {
+        if (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment') {
+            try { await signInWithRedirect(auth, provider); return; } catch (e2) { e = e2; }
+        }
+        if (e.code === 'auth/unauthorized-domain') toast('Domain ini belum diizinkan di Firebase Auth.');
+        else if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') toast('Gagal masuk: ' + (e.code || e.message));
+    } finally { btn.disabled = false; }
+}
+
+function resizeImage(file, size = 128) {
+    return new Promise((resolve, reject) => {
+        const img = new Image();
+        const url = URL.createObjectURL(file);
+        img.onload = () => {
+            const s = Math.min(img.width, img.height);
+            const c = document.createElement('canvas'); c.width = c.height = size;
+            c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
+            URL.revokeObjectURL(url);
+            resolve(c.toDataURL('image/jpeg', 0.8));
+        };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Gambar tidak valid')); };
+        img.src = url;
+    });
+}
+
+function refreshAuthModal() {
+    const logged = !!user;
+    $('auth-out').classList.toggle('hidden', logged);
+    $('auth-in').classList.toggle('hidden', !logged);
+    if (logged) {
+        $('auth-avatar').src = pendingAvatar || user.avatar;
+        $('auth-name').value = user.name;
+    }
+}
+function openAuth() {
+    pendingAvatar = null; refreshAuthModal();
+    const m = $('auth-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+}
+function closeAuth() { const m = $('auth-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+
+$('btn-profile').addEventListener('click', openAuth);
+$('auth-close').addEventListener('click', closeAuth);
+$('auth-modal').addEventListener('click', e => { if (e.target === $('auth-modal')) closeAuth(); });
+$('btn-google').addEventListener('click', loginGoogle);
+$('avatar-pick').addEventListener('click', () => $('avatar-file').click());
+$('avatar-file').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { pendingAvatar = await resizeImage(f); $('auth-avatar').src = pendingAvatar; }
+    catch { toast('File harus berupa gambar.'); }
+});
+$('btn-logout').addEventListener('click', async () => { await signOut(auth); closeAuth(); toast('Kamu sudah keluar.'); });
+$('btn-save-profile').addEventListener('click', async () => {
+    if (!user) return;
+    const name = $('auth-name').value.trim();
+    if (name.length < 2) return toast('Nama minimal 2 karakter.');
+    const btn = $('btn-save-profile'); btn.disabled = true;
+    try {
+        const avatar = pendingAvatar || user.avatar;
+        await setDoc(doc(db, 'users', user.uid), { name, avatar, updatedAt: serverTimestamp() }, { merge: true });
+        user.name = name; user.avatar = avatar; pendingAvatar = null;
+        updateNav(); closeAuth(); toast('Profil disimpan.');
+    } catch (e) { console.error(e); toast('Gagal menyimpan profil.'); }
+    btn.disabled = false;
+});
+
+function updateNav() {
+    $('nav-username').textContent = user ? user.name : 'Masuk';
+    $('nav-sub').textContent = user ? (isAdmin ? 'Owner' : 'Edit profil') : 'Google';
+    $('nav-avatar').src = user ? safeUrl(user.avatar) : DEFAULT_AVATAR;
+    $('nav-online').classList.toggle('hidden', !user);
+    $('btn-bell').classList.toggle('hidden', !user);
+    $('btn-bell').classList.toggle('flex', !!user);
+    $('admin-floating-btn').classList.toggle('hidden', !isAdmin);
+}
+
+onAuthStateChanged(auth, async fb => {
+    if (unsubNotif) { unsubNotif(); unsubNotif = null; }
+    notifs = []; renderNotifs();
+    if (!fb) { user = null; isAdmin = false; watch = new Set(); updateNav(); renderGrid(); syncModalState(); return; }
+
+    try {
+        const ref = doc(db, 'users', fb.uid);
+        const snap = await getDoc(ref);
+        if (snap.exists()) {
+            const d = snap.data();
+            user = { uid: fb.uid, name: d.name || (fb.displayName || 'Penonton').slice(0, 20), avatar: safeUrl(d.avatar || fb.photoURL) };
+            watch = new Set(Array.isArray(d.watchlist) ? d.watchlist : []);
+        } else {
+            user = { uid: fb.uid, name: (fb.displayName || 'Penonton').slice(0, 20), avatar: safeUrl(fb.photoURL) };
+            watch = new Set();
+            await setDoc(ref, { name: user.name, avatar: user.avatar, watchlist: [], createdAt: serverTimestamp() });
+        }
+        try { isAdmin = (await getDoc(doc(db, 'admins', fb.uid))).exists(); } catch { isAdmin = false; }
+    } catch (e) {
+        console.error(e);
+        user = { uid: fb.uid, name: (fb.displayName || 'Penonton').slice(0, 20), avatar: safeUrl(fb.photoURL) };
+        isAdmin = false;
+    }
+    updateNav(); renderGrid(); syncModalState(); listenNotifs();
+});
+
+/* ---------- Pengumuman (satu dokumen config/announcement) ---------- */
+let annData = null;
+function renderAnnouncement() {
+    const banner = $('announcement-banner');
+    if (!annData || !annData.text || !annData.text.trim()) { banner.classList.add('hidden'); return; }
+    const stamp = annData.updatedAt && annData.updatedAt.toMillis ? String(annData.updatedAt.toMillis()) : annData.text;
+    let dismissed = null; try { dismissed = localStorage.getItem('ann_dismissed'); } catch {}
+    if (dismissed === stamp) { banner.classList.add('hidden'); return; }
+    $('announcement-text').textContent = annData.text;
+    try {
+        $('announcement-date').textContent = annData.updatedAt && annData.updatedAt.toDate
+            ? annData.updatedAt.toDate().toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    } catch {}
+    banner.dataset.stamp = stamp;
+    banner.classList.remove('hidden');
+}
+onSnapshot(doc(db, 'config', 'announcement'), s => { annData = s.exists() ? s.data() : null; renderAnnouncement(); }, e => console.warn('announcement', e));
+$('btn-close-announcement').addEventListener('click', () => {
+    try { localStorage.setItem('ann_dismissed', $('announcement-banner').dataset.stamp || ''); } catch {}
+    $('announcement-banner').classList.add('hidden');
+});
+function openAdmin() { const m = $('admin-modal'); m.classList.remove('hidden'); m.classList.add('flex'); $('admin-input-text').value = (annData && annData.text) || ''; }
+function closeAdmin() { const m = $('admin-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+$('btn-admin-open').addEventListener('click', openAdmin);
+$('btn-admin-cancel').addEventListener('click', closeAdmin);
+$('btn-announce-post').addEventListener('click', async () => {
+    const text = $('admin-input-text').value.trim();
+    if (!text) return toast('Isi dulu teksnya.');
+    try {
+        await setDoc(doc(db, 'config', 'announcement'), { text, author: user.name, updatedAt: serverTimestamp() });
+        toast('Pengumuman tayang.'); closeAdmin();
+    } catch (e) { console.error(e); toast('Gagal memposting (cek Security Rules & akses owner).'); }
+});
+$('btn-announce-clear').addEventListener('click', async () => {
+    if (!confirm('Hapus pengumuman yang sedang tayang?')) return;
+    try { await deleteDoc(doc(db, 'config', 'announcement')); closeAdmin(); toast('Pengumuman dihapus.'); }
+    catch (e) { console.error(e); toast('Gagal menghapus.'); }
+});
+
+/* ---------- Data film ---------- */
+async function loadMovies() {
+    try {
+        const res = await fetch('movies.json', { cache: 'no-cache' });
+        if (!res.ok) throw new Error(res.status);
+        movies = await res.json();
+        buildFilters(); renderGrid();
+        const h = location.hash.match(/^#film-(\d+)$/);
+        if (h) openModal(parseInt(h[1], 10), false);
+    } catch (e) {
+        console.error(e);
+        $('grid-container').innerHTML = '<p class="col-span-full text-center text-sm text-[var(--text-secondary)] py-16">Gagal memuat movies.json. Pastikan file ada di folder yang sama dan situs dibuka lewat http(s), bukan langsung dari file.</p>';
+    }
+}
+
+function crowdStats() {
+    const m = {};
+    allReviews.forEach(r => {
+        const n = clampRating(r.rating); if (!n) return;
+        (m[r.movieId] ||= { sum: 0, n: 0 }); m[r.movieId].sum += n; m[r.movieId].n++;
+    });
+    Object.values(m).forEach(s => s.avg = s.sum / s.n);
+    return m;
+}
+
+function buildFilters() {
+    const genres = ['Semua', 'Watchlist', ...[...new Set(movies.flatMap(m => m.genre))].sort()];
+    $('genre-chips').innerHTML = genres.map(g =>
+        `<button class="chip ${g === filters.genre ? 'active' : ''}" data-genre="${esc(g)}" aria-pressed="${g === filters.genre}">${g === 'Watchlist' ? '<i class="fas fa-bookmark mr-1"></i>' : ''}${esc(g)}</button>`).join('');
+    const years = [...new Set(movies.map(m => m.year))].sort((a, b) => b - a);
+    $('year-select').innerHTML = '<option value="all">Semua tahun</option>' + years.map(y => `<option value="${y}">${y}</option>`).join('');
+}
+
+function renderGrid() {
+    const grid = $('grid-container'); if (!movies.length) return;
+    const stats = crowdStats();
+    const q = filters.q.trim().toLowerCase();
+    let list = movies.filter(m => {
+        if (q && !(`${m.title} ${m.dir} ${m.cast}`.toLowerCase().includes(q))) return false;
+        if (filters.genre === 'Watchlist' && !watch.has(m.id)) return false;
+        if (filters.genre !== 'Semua' && filters.genre !== 'Watchlist' && !m.genre.includes(filters.genre)) return false;
+        if (filters.year !== 'all' && String(m.year) !== filters.year) return false;
+        return true;
+    });
+    const s = filters.sort;
+    if (s === 'imdb') list.sort((a, b) => b.imdb - a.imdb);
+    else if (s === 'crowd') list.sort((a, b) => ((stats[b.id]?.avg || 0) - (stats[a.id]?.avg || 0)) || b.imdb - a.imdb);
+    else if (s === 'year-desc') list.sort((a, b) => b.year - a.year);
+    else if (s === 'year-asc') list.sort((a, b) => a.year - b.year);
+    else if (s === 'az') list.sort((a, b) => a.title.localeCompare(b.title));
+
+    $('count-badge').textContent = (list.length === movies.length ? movies.length : `${list.length} / ${movies.length}`) + ' JUDUL';
+    $('empty-state').classList.toggle('hidden', list.length > 0);
+
+    grid.innerHTML = list.map(m => {
+        const st = stats[m.id];
+        const crowd = st ? `<span class="absolute top-2 left-2 bg-black/60 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1"><i class="fas fa-star text-[#F5C518] text-[8px]"></i>${st.avg.toFixed(1)}<span class="text-white/50 font-normal">(${st.n})</span></span>` : '';
+        const wl = watch.has(m.id) ? `<span class="absolute top-2 right-2 bg-amber-500 text-black w-6 h-6 rounded-full flex items-center justify-center text-[10px]"><i class="fas fa-bookmark"></i></span>` : '';
+        return `<div class="poster-aspect glass-card rounded-xl overflow-hidden cursor-pointer relative group border border-[var(--glass-border)]" data-id="${m.id}" role="button" tabindex="0" aria-label="${esc(m.title)} (${m.year})">
+            <img src="${esc(m.img)}" alt="Poster ${esc(m.title)}" loading="lazy" onerror="this.onerror=null;this.src=window.PH" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+            ${crowd}${wl}
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                <h3 class="text-white font-bold text-sm leading-tight drop-shadow-md">${esc(m.title)}</h3>
+                <div class="flex items-center gap-2 mt-1">
+                    <span class="text-[10px] text-gray-300 font-mono">${m.year}</span>
+                    <span class="text-[10px] text-white flex items-center gap-1"><i class="fas fa-star text-[8px]"></i> ${m.imdb}</span>
+                </div>
+            </div>
+        </div>`;
+    }).join('');
+}
+
+$('grid-container').addEventListener('click', e => { const c = e.target.closest('[data-id]'); if (c) openModal(parseInt(c.dataset.id, 10)); });
+$('grid-container').addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const c = e.target.closest('[data-id]'); if (c) { e.preventDefault(); openModal(parseInt(c.dataset.id, 10)); }
+});
+$('genre-chips').addEventListener('click', e => {
+    const b = e.target.closest('[data-genre]'); if (!b) return;
+    if (b.dataset.genre === 'Watchlist' && !user) { toast('Masuk dulu untuk memakai watchlist.'); openAuth(); return; }
+    filters.genre = b.dataset.genre;
+    $('genre-chips').querySelectorAll('.chip').forEach(c => { const on = c.dataset.genre === filters.genre; c.classList.toggle('active', on); c.setAttribute('aria-pressed', on); });
+    renderGrid();
+});
+let searchTimer;
+$('search-input').addEventListener('input', e => { clearTimeout(searchTimer); searchTimer = setTimeout(() => { filters.q = e.target.value; renderGrid(); }, 150); });
+$('year-select').addEventListener('change', e => { filters.year = e.target.value; renderGrid(); });
+$('sort-select').addEventListener('change', e => { filters.sort = e.target.value; renderGrid(); });
+
+/* ---------- Review (satu snapshot untuk semua) ---------- */
+onSnapshot(query(collection(db, 'reviews'), orderBy('createdAt', 'desc'), limit(500)), snap => {
+    allReviews = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    renderGrid(); renderRunning();
+    if (currentId != null) { renderComments(); renderCrowd(); }
+}, e => console.error('reviews', e));
+
+function renderRunning() {
+    const track = $('running-track');
+    const items = allReviews.filter(r => r.text || r.rating).slice(0, 8);
+    if (!items.length) return;
+    const html = items.map(r => {
+        const mv = movies.find(m => m.id === r.movieId);
+        let txt = String(r.text || '').slice(0, 40) + (String(r.text || '').length > 40 ? '...' : '');
+        return `<button class="glass-panel px-4 py-2 rounded-full flex items-center gap-3 w-[280px] text-left hover:bg-[var(--glass-border)] transition border border-[var(--glass-border)]" data-id="${parseInt(r.movieId, 10) || 0}" tabindex="-1">
+            <img src="${esc(safeUrl(r.avatar))}" alt="" class="w-6 h-6 rounded-full border border-[var(--glass-border)] object-cover">
+            <span class="flex-grow overflow-hidden">
+                <span class="flex justify-between items-center">
+                    <span class="text-[10px] font-bold text-[var(--text-primary)] truncate max-w-[130px]">${esc(mv ? mv.title : 'Film')}</span>
+                    <span class="text-[10px] text-[var(--text-secondary)]"><i class="fas fa-star text-[var(--text-primary)]"></i> ${clampRating(r.rating)}</span>
+                </span>
+                <span class="block text-[10px] text-[var(--text-secondary)] truncate">${esc(txt)}</span>
+            </span>
+        </button>`;
+    }).join('');
+    track.innerHTML = html + html;
+}
+$('running-track').addEventListener('click', e => { const c = e.target.closest('[data-id]'); if (c) openModal(parseInt(c.dataset.id, 10)); });
+
+/* ---------- Modal film ---------- */
+function buildStarInputs() {
+    $('input-stars').innerHTML = [1, 2, 3, 4, 5].map(n =>
+        `<button type="button" data-star="${n}" role="radio" aria-checked="false" aria-label="${n} bintang" class="text-gray-500 hover:text-[#F5C518] transition"><i class="far fa-star"></i></button>`).join('');
+}
+function rate(n) {
+    userRating = n;
+    $('input-stars').querySelectorAll('button').forEach((b, i) => {
+        const on = i < n;
+        b.setAttribute('aria-checked', String(i + 1 === n));
+        b.className = (on ? 'text-[#F5C518] scale-110' : 'text-gray-500') + ' hover:text-[#F5C518] transition';
+        b.firstElementChild.className = (on ? 'fas' : 'far') + ' fa-star';
+    });
+}
+$('input-stars').addEventListener('click', e => { const b = e.target.closest('[data-star]'); if (b) rate(parseInt(b.dataset.star, 10)); });
+$('review-text').addEventListener('input', e => { $('review-count').textContent = `${e.target.value.length}/500`; });
+
+function myReview() { return user ? allReviews.find(r => r.id === `${currentId}_${user.uid}`) : null; }
+
+function syncModalState() {
+    if (currentId == null) return;
+    const mine = myReview();
+    $('review-heading').textContent = mine ? 'Ulasanmu' : 'Berikan Rating';
+    $('btn-post').textContent = mine ? 'Perbarui Ulasan' : 'Kirim Ulasan';
+    updateWatchBtn(); renderComments();
+}
+function fillMyReviewForm() {
+    const mine = myReview();
+    $('review-text').value = mine ? (mine.text || '') : '';
+    $('review-count').textContent = `${$('review-text').value.length}/500`;
+    rate(mine ? clampRating(mine.rating) : 0);
+    syncModalState();
+}
+function renderCrowd() {
+    const st = crowdStats()[currentId];
+    $('modal-crowd').innerHTML = st
+        ? `<i class="fas fa-star text-[#F5C518] mr-1"></i>${st.avg.toFixed(1)} <span class="text-white/60 font-normal">dari ${st.n} penonton</span>`
+        : '<span class="text-white/60 font-normal">Belum ada rating</span>';
+}
+function updateWatchBtn() {
+    const on = watch.has(currentId);
+    const b = $('btn-watch');
+    b.setAttribute('aria-pressed', String(on));
+    b.setAttribute('aria-label', on ? 'Hapus dari watchlist' : 'Tambah ke watchlist');
+    b.firstElementChild.className = (on ? 'fas' : 'far') + ' fa-bookmark';
+    b.classList.toggle('!bg-amber-500', on); b.classList.toggle('!text-black', on);
+}
+
+function openModal(id, pushHash = true) {
+    const m = movies.find(x => x.id === id); if (!m) return;
+    currentId = id; commentLimit = 15;
+    const img = $('modal-img'); img.onerror = () => { img.onerror = null; img.src = PH; };
+    img.src = m.img; img.alt = `Poster ${m.title}`;
+    $('modal-imdb').textContent = m.imdb;
+    $('modal-title').textContent = m.title;
+    $('modal-year').textContent = m.year;
+    $('modal-director').textContent = m.dir;
+    $('modal-cast').textContent = m.cast;
+    $('modal-synopsis').textContent = m.syn;
+    $('modal-genre').innerHTML = (m.type === 'series' ? '<span class="genre-tag">Serial</span>' : '') + m.genre.map(g => `<span class="genre-tag">${esc(g)}</span>`).join('');
+    $('modal-scroll').scrollTop = 0;
+
+    const modal = $('movie-modal'); modal.classList.remove('hidden'); modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+    const c = $('modal-content'); c.classList.remove('modal-exit'); c.classList.add('modal-enter-active');
+    if (pushHash) try { history.replaceState(null, '', '#film-' + id); } catch {}
+    renderCrowd(); fillMyReviewForm();
+}
+
+function closeModal() {
+    if (currentId == null) return;
+    const c = $('modal-content'); c.classList.remove('modal-enter-active'); c.classList.add('modal-exit');
+    Object.keys(replySubs).forEach(k => { replySubs[k](); delete replySubs[k]; });
+    currentId = null;
+    try { history.replaceState(null, '', location.pathname + location.search); } catch {}
+    setTimeout(() => {
+        if (currentId != null) return;
+        $('movie-modal').classList.add('hidden'); $('movie-modal').classList.remove('flex');
+        document.body.style.overflow = 'auto';
+    }, 300);
+}
+$('btn-modal-close').addEventListener('click', closeModal);
+$('modal-backdrop').addEventListener('click', closeModal);
+
+$('btn-share').addEventListener('click', async () => {
+    const m = movies.find(x => x.id === currentId); if (!m) return;
+    const url = location.origin + location.pathname + '#film-' + m.id;
+    const data = { title: m.title, text: `Cek ${m.title} (${m.year}) di Three's Movie!`, url };
+    try {
+        if (navigator.share) await navigator.share(data);
+        else { await navigator.clipboard.writeText(url); toast('Link disalin!'); }
+    } catch (e) { if (e.name !== 'AbortError') { try { await navigator.clipboard.writeText(url); toast('Link disalin!'); } catch { toast(url); } } }
+});
+
+$('btn-watch').addEventListener('click', async () => {
+    if (!user) { toast('Masuk dulu untuk memakai watchlist.'); openAuth(); return; }
+    const id = currentId, had = watch.has(id);
+    had ? watch.delete(id) : watch.add(id);
+    updateWatchBtn(); renderGrid();
+    try {
+        await setDoc(doc(db, 'users', user.uid), { watchlist: had ? arrayRemove(id) : arrayUnion(id) }, { merge: true });
+        toast(had ? 'Dihapus dari watchlist.' : 'Masuk watchlist.');
+    } catch (e) {
+        console.error(e); had ? watch.add(id) : watch.delete(id); updateWatchBtn(); renderGrid(); toast('Gagal menyimpan watchlist.');
+    }
+});
+
+/* ---------- Kirim review ---------- */
+$('btn-post').addEventListener('click', async () => {
+    if (!user) { toast('Masuk dulu untuk memberi ulasan.'); openAuth(); return; }
+    const text = $('review-text').value.trim();
+    if (!text && userRating === 0) return toast('Berikan rating atau ulasan!');
+    if (Date.now() - lastPost < 3000) return toast('Pelan-pelan, tunggu sebentar.');
+    const btn = $('btn-post'), label = btn.textContent; btn.disabled = true; btn.textContent = 'Mengirim...';
+    try {
+        const id = `${currentId}_${user.uid}`;
+        const mine = allReviews.find(r => r.id === id);
+        if (mine) {
+            await updateDoc(doc(db, 'reviews', id), { text, rating: userRating, user: user.name, avatar: user.avatar, updatedAt: serverTimestamp() });
+            toast('Ulasan diperbarui.');
+        } else {
+            await setDoc(doc(db, 'reviews', id), {
+                movieId: currentId, uid: user.uid, user: user.name, avatar: user.avatar,
+                text, rating: userRating, isOwner: isAdmin, likedBy: [], createdAt: serverTimestamp()
+            });
+            toast('Ulasan terkirim.');
+        }
+        lastPost = Date.now();
+    } catch (e) { console.error(e); toast('Gagal mengirim ulasan.'); }
+    btn.disabled = false; btn.textContent = label; syncModalState();
+});
+
+/* ---------- Komentar & balasan ---------- */
+function ensureRepliesSub(revId) {
+    if (replySubs[revId]) return;
+    replySubs[revId] = onSnapshot(query(collection(db, 'reviews', revId, 'replies'), orderBy('createdAt', 'asc')), snap => {
+        repliesCache[revId] = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        fillReplies(revId);
+    }, e => console.warn('replies', e));
+}
+function replyHTML(rep, rev) {
+    const own = !!rep.isOwner;
+    const canDel = user && (rep.uid === user.uid || isAdmin || rev.uid === user.uid);
+    return `<div class="flex items-start gap-2 pop-in">
+        <img src="${esc(safeUrl(rep.avatar))}" alt="" class="w-6 h-6 rounded-full border border-white/10 mt-1 object-cover">
+        <div class="bg-black/30 rounded-lg p-2.5 pr-4 border ${own ? 'border-purple-500/50 shadow-[0_0_10px_rgba(168,85,247,0.2)]' : 'border-white/5'} min-w-0">
+            <div class="flex items-center gap-2 mb-0.5">
+                <span class="text-xs font-bold ${own ? 'text-purple-300' : 'text-gray-300'}">${esc(rep.user)}</span>
+                ${own ? '<i class="fas fa-check-circle text-[8px] text-blue-400"></i>' : ''}
+                <span class="text-[8px] text-gray-500">${esc(fmtDate(rep.createdAt))}</span>
+                ${canDel ? `<button data-act="del-reply" data-id="${esc(rev.id)}" data-rid="${esc(rep.id)}" aria-label="Hapus balasan" class="text-[9px] text-red-500/50 hover:text-red-500 ml-1"><i class="fas fa-trash"></i></button>` : ''}
+            </div>
+            <p class="text-xs text-gray-300 leading-snug whitespace-pre-line break-words">${esc(rep.text)}</p>
+        </div>
+    </div>`;
+}
+function fillReplies(revId) {
+    const box = $('replies-' + revId); if (!box) return;
+    const rev = allReviews.find(r => r.id === revId); if (!rev) return;
+    const reps = repliesCache[revId] || [];
+    box.className = reps.length ? 'mt-4 space-y-3 pl-4 border-l-2 border-white/10' : '';
+    box.innerHTML = reps.map(rep => replyHTML(rep, rev)).join('');
+}
+function commentHTML(r) {
+    const likes = Array.isArray(r.likedBy) ? r.likedBy : [];
+    const liked = user && likes.includes(user.uid);
+    const own = !!r.isOwner;
+    const canDel = user && (r.uid === user.uid || isAdmin);
+    const stars = clampRating(r.rating);
+    const edited = r.updatedAt ? ' <span class="text-[8px] text-gray-500">(diedit)</span>' : '';
+    return `<div class="glass-panel p-4 rounded-xl border ${own ? 'border-purple-500/50 bg-purple-900/10' : 'border-white/10 bg-white/5'} relative">
+        <div class="flex items-start gap-3">
+            <div class="relative shrink-0">
+                <img src="${esc(safeUrl(r.avatar))}" alt="" class="w-9 h-9 rounded-full object-cover border border-white/10">
+                ${own ? '<div class="absolute -bottom-1 -right-1 bg-white rounded-full text-[10px] text-blue-500 w-3.5 h-3.5 flex items-center justify-center"><i class="fas fa-check-circle"></i></div>' : ''}
+            </div>
+            <div class="flex-grow min-w-0">
+                <div>
+                    <span class="font-bold text-sm ${own ? 'text-purple-300' : 'text-gray-200'}">${esc(r.user)}</span>
+                    ${own ? '<span class="text-[8px] bg-purple-600 text-white px-1 rounded ml-1">OWNER</span>' : ''}
+                    <span class="text-[9px] text-gray-500 ml-1">${esc(fmtDate(r.createdAt))}</span>${edited}
+                    ${stars ? `<div class="flex text-[8px] text-yellow-500 mt-0.5" aria-label="${stars} bintang">${'<i class="fas fa-star"></i>'.repeat(stars)}</div>` : ''}
+                </div>
+                ${r.text ? `<p class="text-gray-300 text-sm mt-2 font-light leading-relaxed whitespace-pre-line break-words">${esc(r.text)}</p>` : ''}
+                <div class="flex items-center gap-4 mt-3">
+                    <button data-act="like" data-id="${esc(r.id)}" aria-label="Suka" aria-pressed="${!!liked}" class="text-xs ${liked ? 'text-red-500' : 'text-gray-500 hover:text-red-500'} transition flex items-center gap-1">
+                        <i class="${liked ? 'fas' : 'far'} fa-heart"></i> ${likes.length}
+                    </button>
+                    <button data-act="reply-toggle" data-id="${esc(r.id)}" class="text-xs text-gray-500 hover:text-white transition flex items-center gap-1">
+                        <i class="far fa-comment-alt"></i> Balas
+                    </button>
+                    ${canDel ? `<button data-act="del" data-id="${esc(r.id)}" aria-label="Hapus ulasan" class="text-xs text-red-500/50 hover:text-red-500 ml-auto"><i class="fas fa-trash"></i></button>` : ''}
+                </div>
+            </div>
+        </div>
+        <div id="replies-${esc(r.id)}"></div>
+        <div id="reply-box-${esc(r.id)}" class="hidden mt-3 pl-12">
+            <div class="flex gap-2">
+                <input type="text" id="reply-input-${esc(r.id)}" data-reply="${esc(r.id)}" maxlength="300" class="w-full bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-white/30 placeholder-gray-600" placeholder="Tulis balasan..." aria-label="Tulis balasan">
+                <button data-act="reply-send" data-id="${esc(r.id)}" aria-label="Kirim balasan" class="bg-white/10 hover:bg-white/20 text-white px-3 rounded-lg transition border border-white/10"><i class="fas fa-paper-plane text-xs"></i></button>
+            </div>
+        </div>
+    </div>`;
+}
+function renderComments() {
+    if (currentId == null) return;
+    const list = $('comments-list');
+    const open = {};
+    list.querySelectorAll('input[data-reply]').forEach(i => {
+        const b = $('reply-box-' + i.dataset.reply);
+        if (b && !b.classList.contains('hidden')) open[i.dataset.reply] = { v: i.value, f: document.activeElement === i };
+    });
+    const items = allReviews.filter(r => r.movieId === currentId);
+    $('comments-count').textContent = items.length ? `(${items.length})` : '';
+    if (!items.length) {
+        list.innerHTML = '<div class="text-center py-8"><i class="far fa-comment-dots text-4xl text-white/20 mb-3"></i><p class="text-gray-500 text-xs">Jadilah yang pertama berkomentar!</p></div>';
+        return;
+    }
+    const shown = items.slice(0, commentLimit);
+    list.innerHTML = shown.map(commentHTML).join('') +
+        (items.length > commentLimit ? `<button data-act="more" class="w-full py-3 text-xs text-gray-400 hover:text-white border border-white/10 rounded-xl transition">Muat lebih banyak (${items.length - commentLimit})</button>` : '');
+    shown.forEach(r => { ensureRepliesSub(r.id); fillReplies(r.id); });
+    Object.entries(open).forEach(([id, s]) => {
+        const b = $('reply-box-' + id), i = $('reply-input-' + id);
+        if (b && i) { b.classList.remove('hidden'); i.value = s.v; if (s.f) i.focus(); }
+    });
+}
+
+async function submitReply(revId) {
+    if (!user) { toast('Masuk dulu untuk membalas.'); openAuth(); return; }
+    const input = $('reply-input-' + revId); const text = input.value.trim(); if (!text) return;
+    if (Date.now() - lastReply < 5000) return toast('Tunggu beberapa detik sebelum membalas lagi.');
+    try {
+        await addDoc(collection(db, 'reviews', revId, 'replies'), {
+            uid: user.uid, user: user.name, avatar: user.avatar, text, isOwner: isAdmin, createdAt: serverTimestamp()
+        });
+        lastReply = Date.now();
+        input.value = ''; $('reply-box-' + revId).classList.add('hidden');
+        const rev = allReviews.find(r => r.id === revId);
+        if (rev && rev.uid && rev.uid !== user.uid) {
+            addDoc(collection(db, 'notifications'), {
+                toUid: rev.uid, fromUid: user.uid, fromName: user.name, movieId: rev.movieId,
+                text: text.slice(0, 80), read: false, createdAt: serverTimestamp()
+            }).catch(e => console.warn('notif', e));
+        }
+    } catch (e) { console.error(e); toast('Gagal mengirim balasan.'); }
+}
+
+async function toggleLike(revId) {
+    if (!user) { toast('Masuk dulu untuk menyukai.'); openAuth(); return; }
+    const rev = allReviews.find(r => r.id === revId); if (!rev) return;
+    const liked = (rev.likedBy || []).includes(user.uid);
+    try { await updateDoc(doc(db, 'reviews', revId), { likedBy: liked ? arrayRemove(user.uid) : arrayUnion(user.uid) }); }
+    catch (e) { console.error(e); toast('Gagal memproses like.'); }
+}
+
+async function deleteReview(revId) {
+    if (!confirm('Hapus ulasan ini?')) return;
+    try {
+        const reps = await getDocs(collection(db, 'reviews', revId, 'replies'));
+        await Promise.all(reps.docs.map(d => deleteDoc(d.ref)));
+        await deleteDoc(doc(db, 'reviews', revId));
+        if (replySubs[revId]) { replySubs[revId](); delete replySubs[revId]; }
+        if (user && revId === `${currentId}_${user.uid}`) { $('review-text').value = ''; rate(0); }
+        toast('Ulasan dihapus.');
+    } catch (e) { console.error(e); toast('Gagal menghapus ulasan.'); }
+}
+
+$('comments-list').addEventListener('click', async e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const id = b.dataset.id;
+    switch (b.dataset.act) {
+        case 'like': return toggleLike(id);
+        case 'del': return deleteReview(id);
+        case 'more': commentLimit += 15; return renderComments();
+        case 'reply-send': return submitReply(id);
+        case 'reply-toggle': {
+            const box = $('reply-box-' + id); box.classList.toggle('hidden');
+            if (!box.classList.contains('hidden')) setTimeout(() => $('reply-input-' + id).focus(), 50);
+            return;
+        }
+        case 'del-reply':
+            if (!confirm('Hapus balasan ini?')) return;
+            try { await deleteDoc(doc(db, 'reviews', id, 'replies', b.dataset.rid)); } catch (er) { console.error(er); toast('Gagal menghapus balasan.'); }
+    }
+});
+$('comments-list').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && e.target.dataset && e.target.dataset.reply) submitReply(e.target.dataset.reply);
+});
+
+/* ---------- Notifikasi balasan ---------- */
+function listenNotifs() {
+    if (!user) return;
+    unsubNotif = onSnapshot(query(collection(db, 'notifications'), where('toUid', '==', user.uid)), snap => {
+        notifs = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+            .sort((a, b) => ((b.createdAt?.toMillis?.() || Date.now()) - (a.createdAt?.toMillis?.() || Date.now()))).slice(0, 30);
+        renderNotifs();
+    }, e => console.warn('notifs', e));
+}
+function renderNotifs() {
+    const unread = notifs.filter(n => !n.read).length;
+    const badge = $('bell-badge');
+    badge.textContent = unread > 9 ? '9+' : unread;
+    badge.classList.toggle('hidden', !unread); badge.classList.toggle('flex', !!unread);
+    $('notif-list').innerHTML = notifs.length ? notifs.map(n => {
+        const mv = movies.find(m => m.id === n.movieId);
+        return `<button data-nid="${esc(n.id)}" data-mid="${parseInt(n.movieId, 10) || 0}" class="w-full text-left p-2.5 rounded-xl hover:bg-[var(--glass-border)] transition flex gap-2 items-start">
+            <span class="w-2 h-2 rounded-full mt-1.5 shrink-0 ${n.read ? 'bg-transparent' : 'bg-red-500'}"></span>
+            <span class="min-w-0">
+                <span class="block text-xs text-[var(--text-primary)]"><b>${esc(n.fromName)}</b> membalas ulasanmu di <b>${esc(mv ? mv.title : 'sebuah film')}</b></span>
+                <span class="block text-[11px] text-[var(--text-secondary)] truncate">${esc(n.text)}</span>
+            </span>
+        </button>`;
+    }).join('') : '<p class="text-center text-xs text-[var(--text-secondary)] py-6">Belum ada notifikasi.</p>';
+}
+$('btn-bell').addEventListener('click', e => { e.stopPropagation(); $('notif-panel').classList.toggle('hidden'); });
+document.addEventListener('click', e => { if (!e.target.closest('#notif-panel') && !e.target.closest('#btn-bell')) $('notif-panel').classList.add('hidden'); });
+$('notif-list').addEventListener('click', async e => {
+    const b = e.target.closest('[data-nid]'); if (!b) return;
+    $('notif-panel').classList.add('hidden');
+    updateDoc(doc(db, 'notifications', b.dataset.nid), { read: true }).catch(() => {});
+    openModal(parseInt(b.dataset.mid, 10));
+});
+$('btn-readall').addEventListener('click', () => {
+    notifs.filter(n => !n.read).forEach(n => updateDoc(doc(db, 'notifications', n.id), { read: true }).catch(() => {}));
+});
+
+/* ---------- Keyboard ---------- */
+document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (!$('auth-modal').classList.contains('hidden')) return closeAuth();
+    if (!$('admin-modal').classList.contains('hidden')) return closeAdmin();
+    if (!$('notif-panel').classList.contains('hidden')) return $('notif-panel').classList.add('hidden');
+    closeModal();
+});
+window.addEventListener('hashchange', () => {
+    const h = location.hash.match(/^#film-(\d+)$/);
+    if (h && movies.length) openModal(parseInt(h[1], 10), false);
+});
+
+/* ---------- Init ---------- */
+(function init() {
+    let t = 'dark'; try { t = localStorage.getItem('theme') || 'dark'; } catch {}
+    applyTheme(t);
+    $('footer-year').textContent = new Date().getFullYear();
+    $('nav-avatar').src = DEFAULT_AVATAR;
+    buildStarInputs();
+    updateNav();
+    const minWait = new Promise(r => setTimeout(r, 900));
+    Promise.all([loadMovies(), minWait]).then(() => {
+        const w = $('welcome-screen'); w.classList.add('fade-out');
+        setTimeout(() => w.classList.add('hidden'), 500);
+    });
+})();
+    </script>
+</body>
+</html>
