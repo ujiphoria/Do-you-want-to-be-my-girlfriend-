@@ -1,0 +1,707 @@
+[
+  {
+    "id": 1,
+    "title": "Jumbo",
+    "type": "movie",
+    "year": 2025,
+    "dir": "Ryan Adriandhy",
+    "genre": [
+      "Family",
+      "Animation"
+    ],
+    "imdb": 8.6,
+    "cast": "Prince Poetiray, Quinn Salman",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjMxODU2YTYtZjFlZC00MDFlLTg0ZmItNDE5NjMxMmU0ZTlmXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Don adalah anak sepuluh tahun bertubuh besar yang sering jadi bahan ejekan di sekolah. Ia ingin membuktikan diri lewat sebuah pentas yang diangkat dari buku dongeng peninggalan orang tuanya, tetapi buku itu dicuri oleh perundung. Bersama sang nenek dan dua sahabatnya, Don menyusul untuk merebutnya kembali, dan di tengah jalan ia bertemu Meri, hantu kecil yang sedang mencari keluarganya. Film animasi Indonesia ini bercerita tentang persahabatan, keberanian menerima diri sendiri, dan kenangan tentang keluarga.",
+    "lb": "https://letterboxd.com/search/Jumbo/"
+  },
+  {
+    "id": 2,
+    "title": "Agak Laen",
+    "type": "movie",
+    "year": 2024,
+    "dir": "Mouhadkly Ach",
+    "genre": [
+      "Comedy",
+      "Horror"
+    ],
+    "imdb": 7.6,
+    "cast": "Bene Dion, Oki Rengga",
+    "img": "https://m.media-amazon.com/images/M/MV5BODg5YzA5MmEtN2NkOC00M2JhLTgzZjktZjg1M2U3ZmEyN2IyXkEyXkFqcGc@._V1_FMjpg_UX528_.jpg",
+    "syn": "Empat sahabat bekerja menjaga wahana rumah hantu di sebuah pasar malam yang sepi pengunjung. Ketika akhirnya ada pengunjung yang benar-benar ketakutan, kejadian itu berbuntut masalah besar yang berusaha mereka tutupi bersama-sama. Komedi horor berlogat Batak ini mengandalkan kekacauan yang menumpuk, humor kelakuan, dan chemistry para pemainnya yang terasa akrab.",
+    "lb": "https://letterboxd.com/search/Agak%20Laen/"
+  },
+  {
+    "id": 3,
+    "title": "Sore: Istri dari Masa Depan",
+    "type": "movie",
+    "year": 2025,
+    "dir": "Yandy Laurens",
+    "genre": [
+      "Sci-Fi",
+      "Romance"
+    ],
+    "imdb": 7.7,
+    "cast": "Sheila Dara, Dion Wiyoko",
+    "img": "https://a.ltrbxd.com/resized/film-poster/1/2/7/0/8/1/4/1270814-sore-a-wife-from-the-future-0-1000-0-1500-crop.jpg?v=7a31b7c5a8",
+    "syn": "Jonathan, fotografer asal Indonesia yang tinggal di Zagreb, menjalani hari-hari dengan merokok, minum, dan mengabaikan kesehatannya. Suatu hari seorang perempuan bernama Sore muncul dan mengaku sebagai istrinya dari masa depan, datang untuk mencegah kematiannya. Sore mencoba mengubah kebiasaan Jonathan, tetapi waktu terus mengulang dan upayanya tak pernah cukup. Pelan-pelan terungkap bahwa akar masalahnya ada pada hubungan Jonathan yang renggang dengan ayahnya. Romansa fiksi ilmiah yang melankolis tentang penyesalan, kehilangan, dan kesempatan kedua.",
+    "lb": "https://letterboxd.com/search/Sore%3A%20Istri%20dari%20Masa%20Depan/"
+  },
+  {
+    "id": 4,
+    "title": "Stealing Raden Saleh",
+    "type": "movie",
+    "year": 2022,
+    "dir": "Angga Dwimas Sasongko",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "imdb": 7.3,
+    "cast": "Iqbaal Ramadhan, Angga Yunanda",
+    "img": "https://a.ltrbxd.com/resized/film-poster/7/4/8/4/1/0/748410-stealing-raden-saleh-0-1000-0-1500-crop.jpg?v=a933bb731e",
+    "syn": "Piko, pemalsu lukisan yang handal, bersama komplotan sahabatnya menyusun rencana mencuri lukisan karya Raden Saleh yang tersimpan di Istana Negara. Setiap anggota punya keahlian dan alasan pribadi masing-masing untuk ikut dalam aksi yang nyaris mustahil itu. Film perampokan bergaya anak muda ini memadukan ketegangan, humor, dan latar sejarah seni Indonesia.",
+    "lb": "https://letterboxd.com/search/Stealing%20Raden%20Saleh/"
+  },
+  {
+    "id": 5,
+    "title": "Glorious Days",
+    "type": "movie",
+    "year": 2019,
+    "dir": "Riri Riza",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 7.4,
+    "cast": "Maizura, Sheryl Sheinafia",
+    "img": "https://a.ltrbxd.com/resized/film-poster/5/2/9/5/6/2/529562-glorious-days-0-1000-0-1500-crop.jpg?v=70f7d56aec",
+    "syn": "Vina, perempuan paruh baya, berusaha memenuhi permintaan terakhir sahabatnya Kris yang sedang sakit: menyatukan kembali geng SMA mereka. Cerita berpindah antara masa kini dan era 1990-an ketika mereka masih remaja. Lewat dua lini waktu itu, film ini menelusuri ikatan persahabatan yang membentuk mereka dan bagaimana hubungan itu berubah seiring waktu.",
+    "lb": "https://letterboxd.com/search/Glorious%20Days/"
+  },
+  {
+    "id": 6,
+    "title": "5 cm",
+    "type": "movie",
+    "year": 2012,
+    "dir": "Rizal Mantovani",
+    "genre": [
+      "Adventure",
+      "Drama"
+    ],
+    "imdb": 7.3,
+    "cast": "Herjunot Ali, Raline Shah",
+    "img": "https://m.media-amazon.com/images/M/MV5BYzEyM2VlZTgtNGI3MS00NzBiLWJkODItNGE4OWU5M2FmNTg0XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Lima sahabat yang hampir tak terpisahkan memutuskan berpisah selama tiga bulan tanpa saling berkabar, lalu bertemu lagi untuk mendaki Gunung Semeru dengan Mahameru sebagai tujuan. Perjalanan panjang itu menguji persahabatan, mimpi, dan perasaan terpendam mereka. Diadaptasi dari novel populer karya Donny Dhirgantoro.",
+    "lb": "https://letterboxd.com/search/5%20cm/"
+  },
+  {
+    "id": 7,
+    "title": "Train To Busan",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Yeon Sang-ho",
+    "genre": [
+      "Horror",
+      "Action"
+    ],
+    "imdb": 7.6,
+    "cast": "Gong Yoo, Ma Dong-seok",
+    "img": "https://a.ltrbxd.com/resized/film-poster/3/3/0/9/1/2/330912-train-to-busan-0-1000-0-1500-crop.jpg?v=c85e151cfe",
+    "syn": "Seok-woo, ayah yang sibuk dengan pekerjaannya, mengantar putrinya Su-an naik kereta cepat KTX menuju Busan untuk bertemu ibunya. Saat perjalanan berlangsung, wabah zombie meledak di seluruh negeri dan menyebar ke dalam gerbong. Para penumpang harus bertahan hidup di ruang sempit, sementara pilihan-pilihan sulit memperlihatkan siapa yang rela berkorban dan siapa yang hanya memikirkan diri sendiri.",
+    "lb": "https://letterboxd.com/search/Train%20To%20Busan/"
+  },
+  {
+    "id": 8,
+    "title": "Unlocked",
+    "type": "movie",
+    "year": 2023,
+    "dir": "Kim Tae-joon",
+    "genre": [
+      "Thriller"
+    ],
+    "imdb": 6.4,
+    "cast": "Chun Woo-hee, Yim Si-wan",
+    "img": "https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Na-mi kehilangan ponselnya, dan benda itu jatuh ke tangan orang asing yang menyalin seluruh isinya. Dari situ ia mulai mengawasi dan mengendalikan hidup Na-mi, mulai dari pesan pribadi sampai lokasi sehari-hari. Thriller psikologis ini memanfaatkan rasa takut yang dekat dengan kita semua: betapa banyak yang tersimpan di dalam satu ponsel.",
+    "lb": "https://letterboxd.com/search/Unlocked/"
+  },
+  {
+    "id": 9,
+    "title": "The Call",
+    "type": "movie",
+    "year": 2020,
+    "dir": "Chung-Hyun Lee",
+    "genre": [
+      "Thriller",
+      "Mystery"
+    ],
+    "imdb": 7.1,
+    "cast": "Park Shin-hye, Jeon Jong-seo",
+    "img": "https://m.media-amazon.com/images/M/MV5BYzZlOGEyZTMtYmIxYS00NmIxLWIwNjYtMzY3Yjg2OThjODU2XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Seo-yeon pulang ke rumah masa kecilnya dan menemukan telepon lama yang tersambung dengan Young-sook, seorang perempuan yang tinggal di rumah yang sama pada tahun 1999. Percakapan mereka awalnya terasa hangat, sampai perubahan kecil di masa lalu mulai mengubah masa kini. Thriller misteri ini makin mencekam ketika satu pihak menyadari bahwa waktu bisa dipakai sebagai senjata.",
+    "lb": "https://letterboxd.com/search/The%20Call/"
+  },
+  {
+    "id": 10,
+    "title": "Love Your Enemy",
+    "type": "series",
+    "year": 2024,
+    "dir": "Park Joon-hwa",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 7.4,
+    "cast": "Ju Ji-hoon, Jung Yu-mi",
+    "img": "https://a.ltrbxd.com/resized/film-poster/1/2/9/8/3/1/7/1298317-love-your-enemy-0-1000-0-1500-crop.jpg?v=633a4ce23b",
+    "syn": "Seok Ji-won dan Yoon Ji-won lahir pada hari yang sama dengan nama yang hampir sama, dan keluarga mereka bermusuhan turun-temurun. Setelah lulus mereka berpisah jalan, lalu bertemu lagi delapan belas tahun kemudian di SMA lama mereka: yang satu sebagai ketua yayasan, yang lain sebagai guru olahraga. Rivalitas lama kambuh, tetapi perasaan yang tak pernah selesai ikut muncul. Catatan: ini serial TV 12 episode dari tvN, bukan film.",
+    "lb": "https://letterboxd.com/search/Love%20Your%20Enemy/"
+  },
+  {
+    "id": 11,
+    "title": "High & Low: The Movie",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Shigeaki Kubo",
+    "genre": [
+      "Action"
+    ],
+    "imdb": 6.4,
+    "cast": "AKIRA, Takahiro",
+    "img": "https://m.media-amazon.com/images/M/MV5BNDFkY2IwZjgtZmIyMi00MTc5LTgzYzktZDFjNmJkNjFmMTkwXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Di kawasan SWORD yang dikuasai beberapa geng berandalan dengan wilayah masing-masing, muncul ancaman baru yang memaksa para pemimpin yang biasanya bersaing untuk saling berhadapan. Film aksi ini menonjolkan koreografi tarung, solidaritas antar anggota geng, dan gaya visual yang khas dari waralaba HiGH&LOW.",
+    "lb": "https://letterboxd.com/search/High%20%26%20Low%3A%20The%20Movie/"
+  },
+  {
+    "id": 12,
+    "title": "Crows Zero",
+    "type": "movie",
+    "year": 2007,
+    "dir": "Takashi Miike",
+    "genre": [
+      "Action"
+    ],
+    "imdb": 7,
+    "cast": "Shun Oguri, Kyôsuke Yabe",
+    "img": "https://m.media-amazon.com/images/M/MV5BNDM1NDI1NDYtZTgzZi00NDFiLTg4MjQtODllY2M1ZDA2YWY5XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Genji Takiya masuk ke SMA Suzuran, sekolah khusus laki-laki yang terkenal sebagai sarang berandalan, dengan ambisi menjadi penguasa tertinggi di sana. Ia harus menghadapi geng-geng yang saling berebut kekuasaan dan rival-rival kuat yang tak mau tunduk. Film aksi ini mengangkat tema persaingan, loyalitas, dan jati diri anak muda, diadaptasi dari manga Crows.",
+    "lb": "https://letterboxd.com/search/Crows%20Zero/"
+  },
+  {
+    "id": 13,
+    "title": "One Love",
+    "type": "movie",
+    "year": 2003,
+    "dir": "Rick Elgood",
+    "genre": [
+      "Romance"
+    ],
+    "imdb": 6.1,
+    "cast": "Ky-Mani Marley, Cherine Anderson",
+    "img": "https://m.media-amazon.com/images/M/MV5BZjc0OWQ1ZjUtZTNlNy00Mjg4LThkNTItYzk2MmE1MDVhMzU3XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Kris, musisi muda dari Kingston yang menganut Rastafari, jatuh cinta pada Serena, anak seorang pendeta konservatif yang bernyanyi di paduan suara gereja. Perbedaan latar keyakinan dan kelas sosial membuat hubungan mereka ditentang keluarga dan lingkungan. Film romansa Jamaika ini memakai musik reggae dan gospel sebagai jembatan di antara dua dunia.",
+    "lb": "https://letterboxd.com/search/One%20Love/"
+  },
+  {
+    "id": 14,
+    "title": "The Sound of Music",
+    "type": "movie",
+    "year": 1965,
+    "dir": "Robert Wise",
+    "genre": [
+      "Musical",
+      "Drama"
+    ],
+    "imdb": 8.1,
+    "cast": "Julie Andrews, Christopher Plummer",
+    "img": "https://m.media-amazon.com/images/M/MV5BYWJhYmU4MjQtZDJhYi00ZGVjLTlkNTEtNzkzNGVjOWQ3MjcwXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Maria, calon biarawati di Salzburg yang terlalu bebas untuk kehidupan biara, dikirim menjadi pengasuh tujuh anak Kapten von Trapp di Austria tahun 1938. Dengan nyanyian dan kehangatannya, rumah yang dingin dan penuh disiplin perlahan berubah. Di balik cerita musikal yang ceria ini, bayangan perang dan aneksasi Nazi semakin mendekat ke keluarga tersebut.",
+    "lb": "https://letterboxd.com/search/The%20Sound%20of%20Music/"
+  },
+  {
+    "id": 15,
+    "title": "Passion Play",
+    "type": "movie",
+    "year": 2010,
+    "dir": "Mitch Glazer",
+    "genre": [
+      "Drama",
+      "Fantasy"
+    ],
+    "imdb": 4.5,
+    "cast": "Mickey Rourke, Megan Fox",
+    "img": "https://a.ltrbxd.com/resized/film-poster/2/5/8/6/3/25863-passion-play-0-1000-0-1500-crop.jpg?v=fd0c2e5271",
+    "syn": "Nate Poole, pemain trompet jazz yang kariernya merosot, menyelamatkan seorang perempuan misterius bernama Lily dari kekerasan di tengah padang pasir. Ia mendapati bahwa Lily punya sayap, dan gangster sirkus bernama Happy Shannon menginginkannya. Drama fantasi ini mencampur romansa, kejahatan, dan nuansa dongeng yang aneh.",
+    "lb": "https://letterboxd.com/search/Passion%20Play/"
+  },
+  {
+    "id": 16,
+    "title": "Forrest Gump",
+    "type": "movie",
+    "year": 1994,
+    "dir": "Robert Zemeckis",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 8.8,
+    "cast": "Tom Hanks",
+    "img": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "syn": "Forrest Gump menceritakan hidupnya dari bangku halte kepada orang-orang yang kebetulan duduk di sebelahnya. Dengan polos dan apa adanya, ia tanpa sengaja terlibat dalam berbagai peristiwa besar Amerika dari dekade ke dekade. Satu hal yang tak pernah berubah adalah cintanya pada Jenny, teman masa kecilnya. Kisah yang hangat tentang ketulusan, takdir, dan menjalani hidup apa adanya.",
+    "lb": "https://letterboxd.com/search/Forrest%20Gump/"
+  },
+  {
+    "id": 17,
+    "title": "Se7en",
+    "type": "movie",
+    "year": 1995,
+    "dir": "David Fincher",
+    "genre": [
+      "Crime",
+      "Mystery"
+    ],
+    "imdb": 8.6,
+    "cast": "Brad Pitt, Morgan Freeman",
+    "img": "https://image.tmdb.org/t/p/w500/6yoghtyTpznpBik8EngEmJskVUO.jpg",
+    "syn": "Detektif Somerset yang menjelang pensiun dan Mills yang baru pindah tugas dipaksa bekerja sama memburu pembunuh berantai. Setiap korban dibunuh sesuai satu dari tujuh dosa mematikan, dan tiap kasus meninggalkan petunjuk berikutnya. Thriller kelam ini terkenal karena atmosfernya yang suram dan ketegangan yang terus naik.",
+    "lb": "https://letterboxd.com/search/Se7en/"
+  },
+  {
+    "id": 18,
+    "title": "La La Land",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Damien Chazelle",
+    "genre": [
+      "Romance",
+      "Musical"
+    ],
+    "imdb": 8,
+    "cast": "Ryan Gosling, Emma Stone",
+    "img": "https://m.media-amazon.com/images/M/MV5BMzUzNDM2NzM2MV5BMl5BanBnXkFtZTgwNTM3NTg4OTE@._V1_.jpg",
+    "syn": "Mia, aktris yang bercita-cita besar, dan Sebastian, pianis jazz yang ingin membuka klubnya sendiri, bertemu di Los Angeles dan jatuh cinta. Saat mimpi masing-masing mulai menuntut pengorbanan, hubungan mereka diuji. Musikal romantis ini memadukan warna-warna cerah, nomor tari, dan rasa getir manis tentang memilih antara cinta dan cita-cita.",
+    "lb": "https://letterboxd.com/search/La%20La%20Land/"
+  },
+  {
+    "id": 19,
+    "title": "(500) Days of Summer",
+    "type": "movie",
+    "year": 2009,
+    "dir": "Marc Webb",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "imdb": 7.6,
+    "cast": "Joseph Gordon-Levitt, Zooey Deschanel",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTk5MjM4OTU1OV5BMl5BanBnXkFtZTcwODkzNDIzMw@@._V1_.jpg",
+    "syn": "Tom, penulis kartu ucapan yang percaya pada cinta sejati, jatuh hati pada Summer yang tak percaya pada hubungan serius. Kisah mereka diceritakan tidak berurutan sepanjang 500 hari, melompat antara masa-masa bahagia dan masa-masa pahit. Komedi romantis ini sengaja tidak menjanjikan akhir yang manis, dan itu yang membuatnya terasa jujur.",
+    "lb": "https://letterboxd.com/search/(500)%20Days%20of%20Summer/"
+  },
+  {
+    "id": 20,
+    "title": "The Greatest Showman",
+    "type": "movie",
+    "year": 2017,
+    "dir": "Michael Gracey",
+    "genre": [
+      "Musical",
+      "Drama"
+    ],
+    "imdb": 7.5,
+    "cast": "Hugh Jackman, Zac Efron",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjI1NDYzNzY2Ml5BMl5BanBnXkFtZTgwODQwODczNTM@._V1_.jpg",
+    "syn": "Terinspirasi dari kisah P.T. Barnum, film ini mengikuti seorang pria miskin yang membangun pertunjukan sirkus penuh orang-orang yang dianggap berbeda oleh masyarakat. Kesuksesan membawanya pada ambisi yang lebih besar dan membuatnya terancam kehilangan hal-hal yang paling penting. Musikal ini menonjolkan lagu-lagu bertenaga dan pesan tentang penerimaan.",
+    "lb": "https://letterboxd.com/search/The%20Greatest%20Showman/"
+  },
+  {
+    "id": 21,
+    "title": "Cruella",
+    "type": "movie",
+    "year": 2021,
+    "dir": "Craig Gillespie",
+    "genre": [
+      "Comedy",
+      "Crime"
+    ],
+    "imdb": 7.3,
+    "cast": "Emma Stone, Emma Thompson",
+    "img": "https://m.media-amazon.com/images/M/MV5BMWY5MjljNjctZjhjZS00MWY0LTgwYzUtZTJiYTVmMmJkM2E0XkEyXkFqcGc@._V1_.jpg",
+    "syn": "London tahun 1970-an. Estella, perempuan muda berbakat dan nakal dengan mimpi di dunia mode, bekerja di bawah bimbingan desainer ternama, Baroness von Hellman. Seiring ambisi dan rahasia masa lalunya terungkap, muncul sisi lain dirinya yang berani, kejam, dan penuh gaya: Cruella. Film ini menampilkan asal-usul tokoh tersebut dengan kostum dan musik punk yang mencolok.",
+    "lb": "https://letterboxd.com/search/Cruella/"
+  },
+  {
+    "id": 22,
+    "title": "Mission: Impossible",
+    "type": "movie",
+    "year": 1996,
+    "dir": "Brian De Palma",
+    "genre": [
+      "Action"
+    ],
+    "imdb": 7.2,
+    "cast": "Tom Cruise",
+    "img": "https://m.media-amazon.com/images/M/MV5BOTI4ZmFlNWItYjkwZC00ZDcyLWIwNTctOGI5MDdlOWI3ZGIzXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Ethan Hunt, agen IMF, kehilangan seluruh timnya setelah misi di Praha berantakan dan ia sendiri dicurigai sebagai pengkhianat. Dalam pelarian, ia harus mencari pelaku sebenarnya dengan bantuan para peretas dan agen bayaran. Film aksi mata-mata ini membuka waralaba Mission: Impossible dengan adegan penyusupan yang ikonik.",
+    "lb": "https://letterboxd.com/search/Mission%3A%20Impossible/"
+  },
+  {
+    "id": 23,
+    "title": "Dead Poets Society",
+    "type": "movie",
+    "year": 1989,
+    "dir": "Peter Weir",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 8.1,
+    "cast": "Robin Williams, Ethan Hawke",
+    "img": "https://m.media-amazon.com/images/M/MV5BMDYwNGVlY2ItMWYxMS00YjZiLWE5MTAtYWM5NWQ2ZWJjY2Q3XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Pada tahun 1959 di Welton Academy, sekolah asrama yang sangat ketat, seorang guru sastra bernama John Keating mengajar dengan cara yang tidak lazim dan mengajak murid-muridnya berani berpikir sendiri. Sekelompok murid menghidupkan kembali klub rahasia pecinta puisi, dan keberanian baru itu membawa konsekuensi yang tidak mereka duga. Drama yang menyentuh tentang kebebasan, tekanan orang tua, dan menemukan suara sendiri.",
+    "lb": "https://letterboxd.com/search/Dead%20Poets%20Society/"
+  },
+  {
+    "id": 24,
+    "title": "The Color Purple",
+    "type": "movie",
+    "year": 2023,
+    "dir": "Blitz Bazawule",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 6.8,
+    "cast": "Fantasia Barrino",
+    "img": "https://m.media-amazon.com/images/M/MV5BYzg2ZGEzZjItZWY3Ni00MTFjLTk3ZmEtZTE1OGFmOTkzM2I4XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Celie, perempuan muda di Georgia awal 1900-an, dipisahkan dari adiknya Nettie dan menjalani hidup penuh tekanan. Lewat pertemanannya dengan penyanyi karismatik Shug Avery dan sosok-sosok perempuan kuat di sekitarnya, ia belajar menemukan suaranya sendiri. Versi musikal dari novel Alice Walker ini berpusat pada ketahanan, solidaritas, dan cinta.",
+    "lb": "https://letterboxd.com/search/The%20Color%20Purple/"
+  },
+  {
+    "id": 25,
+    "title": "White Chicks",
+    "type": "movie",
+    "year": 2004,
+    "dir": "Keenen Ivory Wayans",
+    "genre": [
+      "Comedy"
+    ],
+    "imdb": 5.9,
+    "cast": "Marlon Wayans, Shawn Wayans",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTY3OTg2OTM3OV5BMl5BanBnXkFtZTYwNzY5OTA3._V1_.jpg",
+    "syn": "Dua agen FBI bersaudara, Marcus dan Kevin, gagal dalam sebuah tugas dan terpaksa menebusnya dengan melindungi dua saudari sosialita dari rencana penculikan. Karena situasinya, mereka harus menyamar menjadi dua perempuan kulit putih kaya raya, lengkap dengan kehidupan sosial mereka. Komedi slapstick ini bergantung pada kekonyolan penyamaran dan situasi canggung.",
+    "lb": "https://letterboxd.com/search/White%20Chicks/"
+  },
+  {
+    "id": 26,
+    "title": "The Maze Runner",
+    "type": "movie",
+    "year": 2014,
+    "dir": "Wes Ball",
+    "genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "imdb": 6.8,
+    "cast": "Dylan O'Brien, Kaya Scodelario",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjUyNTA3MTAyM15BMl5BanBnXkFtZTgwOTEyMTkyMjE@._V1_.jpg",
+    "syn": "Thomas terbangun di dalam lift tanpa ingatan dan tiba di Glade, tempat sekelompok remaja laki-laki hidup dikelilingi labirin raksasa yang dindingnya bergeser setiap malam. Beberapa dari mereka bertugas menjelajahi labirin untuk mencari jalan keluar, dan Thomas menolak sekadar menerima keadaan. Film petualangan fiksi ilmiah ini menyuguhkan misteri, kerja sama, dan ketegangan khas distopia remaja.",
+    "lb": "https://letterboxd.com/search/The%20Maze%20Runner/"
+  },
+  {
+    "id": 27,
+    "title": "Little Miss Sunshine",
+    "type": "movie",
+    "year": 2006,
+    "dir": "Jonathan Dayton",
+    "genre": [
+      "Comedy"
+    ],
+    "imdb": 7.8,
+    "cast": "Steve Carell, Toni Collette",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTgzNTgzODU0NV5BMl5BanBnXkFtZTcwMjEyMjMzMQ@@._V1_.jpg",
+    "syn": "Olive, gadis tujuh tahun yang bermimpi menjadi ratu kecantikan, lolos ke kontes Little Miss Sunshine di California. Seluruh keluarganya yang kacau dan masing-masing punya masalah sendiri memutuskan berangkat bersama dengan sebuah van VW kuning tua. Komedi drama perjalanan ini menertawakan obsesi akan kesuksesan sambil menunjukkan betapa hangatnya keluarga yang tidak sempurna.",
+    "lb": "https://letterboxd.com/search/Little%20Miss%20Sunshine/"
+  },
+  {
+    "id": 28,
+    "title": "The Devil Wears Prada",
+    "type": "movie",
+    "year": 2006,
+    "dir": "David Frankel",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdb": 7,
+    "cast": "Anne Hathaway, Meryl Streep",
+    "img": "https://m.media-amazon.com/images/M/MV5BOWM3NTI3YWEtYjJmMy00M2U5LWI1NzEtZWM3ZDY2ZWNjOGRiXkEyXkFqcGc@._V1_FMjpg_UY2500_.jpg",
+    "syn": "Andy, lulusan baru yang bercita-cita jadi jurnalis, mengambil pekerjaan sebagai asisten Miranda Priestly, redaktur majalah mode Runway yang dikenal sangat menuntut. Tuntutan kerja yang tak masuk akal mengubah penampilan, prioritas, dan hubungan pribadinya. Film ini menyajikan dunia mode yang glamor sekaligus pertanyaan tentang harga sebuah ambisi.",
+    "lb": "https://letterboxd.com/search/The%20Devil%20Wears%20Prada/"
+  },
+  {
+    "id": 29,
+    "title": "The Help",
+    "type": "movie",
+    "year": 2011,
+    "dir": "Tate Taylor",
+    "genre": [
+      "Drama"
+    ],
+    "imdb": 8,
+    "cast": "Viola Davis, Emma Stone",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTM5OTMyMjIxOV5BMl5BanBnXkFtZTcwNzU4MjIwNQ@@._V1_.jpg",
+    "syn": "Skeeter, perempuan muda yang ingin menjadi penulis di Jackson, Mississippi, tahun 1960-an, mulai mewawancarai para pembantu rumah tangga kulit hitam tentang pengalaman mereka bekerja untuk keluarga kulit putih. Aibileen dan Minny memutuskan ikut bercerita meski taruhannya keselamatan mereka. Drama ini mengangkat keberanian bersuara di tengah diskriminasi rasial.",
+    "lb": "https://letterboxd.com/search/The%20Help/"
+  },
+  {
+    "id": 30,
+    "title": "Breaking Bad",
+    "type": "series",
+    "year": 2008,
+    "dir": "Vince Gilligan",
+    "genre": [
+      "Crime"
+    ],
+    "imdb": 9.5,
+    "cast": "Bryan Cranston, Aaron Paul",
+    "img": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Walter White, guru kimia SMA yang baru didiagnosis kanker paru-paru, ingin meninggalkan uang untuk keluarganya. Ia bergabung dengan mantan muridnya, Jesse Pinkman, untuk memproduksi metamfetamin dengan kualitas luar biasa. Serial lima musim ini mengikuti bagaimana keputusan awal yang tampak masuk akal perlahan mengubah Walter menjadi orang yang sama sekali berbeda.",
+    "lb": "https://letterboxd.com/search/Breaking%20Bad/"
+  },
+  {
+    "id": 31,
+    "title": "Ocean's Eight",
+    "type": "movie",
+    "year": 2018,
+    "dir": "Gary Ross",
+    "genre": [
+      "Crime",
+      "Action"
+    ],
+    "imdb": 6.3,
+    "cast": "Sandra Bullock, Cate Blanchett",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjAyNDEyMzc4Ml5BMl5BanBnXkFtZTgwMjEzNjM0NTM@._V1_.jpg",
+    "syn": "Debbie Ocean, adik dari Danny Ocean, baru keluar dari penjara dan sudah menyiapkan rencana besar: mencuri kalung berlian bernilai fantastis saat Met Gala. Ia merekrut tim perempuan dengan keahlian berbeda-beda, dari peretas sampai ahli perhiasan. Film perampokan ini bermain dengan gaya, kerja sama tim, dan kejutan di menit-menit terakhir.",
+    "lb": "https://letterboxd.com/search/Ocean's%20Eight/"
+  },
+  {
+    "id": 32,
+    "title": "Pitch Perfect",
+    "type": "movie",
+    "year": 2012,
+    "dir": "Jason Moore",
+    "genre": [
+      "Music"
+    ],
+    "imdb": 7.1,
+    "cast": "Anna Kendrick, Rebel Wilson",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTcyMTMzNzE5N15BMl5BanBnXkFtZTcwNzg5NjM5Nw@@._V1_.jpg",
+    "syn": "Beca, mahasiswi baru yang sebenarnya ingin jadi DJ, terpaksa bergabung dengan Barden Bellas, grup a cappella perempuan yang sedang berusaha bangkit setelah kegagalan memalukan. Mereka harus menyesuaikan gaya lama dengan ide baru sambil menghadapi grup-grup saingan. Komedi musikal ini terkenal dengan adegan nyanyian a cappella dan humor yang cepat.",
+    "lb": "https://letterboxd.com/search/Pitch%20Perfect/"
+  },
+  {
+    "id": 33,
+    "title": "Avatar: The Way of Water",
+    "type": "movie",
+    "year": 2022,
+    "dir": "James Cameron",
+    "genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "imdb": 7.5,
+    "cast": "Sam Worthington, Zoe Saldaña",
+    "img": "https://m.media-amazon.com/images/M/MV5BNWI0Y2NkOWEtMmM2OC00MjQ3LWI1YzItZGQxYzQ3NzI4NWZmXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Bertahun-tahun setelah peristiwa film pertama, Jake Sully dan Neytiri hidup bersama keluarga mereka di Pandora, sampai manusia kembali datang dengan ancaman baru. Mereka mengungsi ke klan Metkayina di wilayah laut dan harus belajar hidup dengan budaya serta lautan yang berbeda. Film fiksi ilmiah ini menonjolkan visual bawah laut yang luas dan tema keluarga.",
+    "lb": "https://letterboxd.com/search/Avatar%3A%20The%20Way%20of%20Water/"
+  },
+  {
+    "id": 34,
+    "title": "Avengers: Infinity War",
+    "type": "movie",
+    "year": 2018,
+    "dir": "Anthony Russo",
+    "genre": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "imdb": 8.4,
+    "cast": "Robert Downey Jr, Chris Hemsworth",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg",
+    "syn": "Thanos berkeliling alam semesta mengumpulkan enam Infinity Stone dengan tujuan memusnahkan setengah kehidupan. Para Avengers, Guardians of the Galaxy, dan pahlawan lain bersatu dari berbagai tempat untuk menghentikannya. Film superhero ini sengaja berfokus pada taruhan terbesar, dengan banyak karakter dan akhir yang berani.",
+    "lb": "https://letterboxd.com/search/Avengers%3A%20Infinity%20War/"
+  },
+  {
+    "id": 35,
+    "title": "Captain America: Civil War",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Anthony Russo",
+    "genre": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "imdb": 7.8,
+    "cast": "Chris Evans, Robert Downey Jr",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjQ0MTgyNjAxMV5BMl5BanBnXkFtZTgwNjUzMDkyODE@._V1_.jpg",
+    "syn": "Setelah sebuah misi Avengers menimbulkan korban sipil, pemerintah mendorong pengawasan resmi atas kekuatan mereka. Steve Rogers dan Tony Stark berbeda sikap, dan tim terbelah menjadi dua kubu, sementara Bucky menjadi pemicu konflik pribadi. Film ini menampilkan benturan prinsip antar sahabat dan memperkenalkan beberapa pahlawan baru.",
+    "lb": "https://letterboxd.com/search/Captain%20America%3A%20Civil%20War/"
+  },
+  {
+    "id": 36,
+    "title": "Zootopia 2",
+    "type": "movie",
+    "year": 2025,
+    "dir": "Jared Bush",
+    "genre": [
+      "Animation",
+      "Comedy"
+    ],
+    "imdb": 7.5,
+    "cast": "Ginnifer Goodwin, Jason Bateman",
+    "img": "https://m.media-amazon.com/images/M/MV5BYjg1Mjc3MjQtMTZjNy00YWVlLWFhMWEtMWI3ZTgxYjJmNmRlXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Judy Hopps dan Nick Wilde baru saja resmi menjadi rekan, tetapi perbedaan cara kerja mereka membuat kepala polisi mengancam memisahkan keduanya. Kekacauan pecah saat seekor ular pit viper bernama Gary De'Snake muncul di sebuah gala besar di kota. Judy dan Nick dituduh melakukan kejahatan yang tidak mereka lakukan, dan harus melarikan diri sambil menguak sejarah tersembunyi Zootopia.",
+    "lb": "https://letterboxd.com/search/Zootopia%202/"
+  },
+  {
+    "id": 37,
+    "title": "Coco",
+    "type": "movie",
+    "year": 2017,
+    "dir": "Lee Unkrich",
+    "genre": [
+      "Animation",
+      "Family"
+    ],
+    "imdb": 8.4,
+    "cast": "Anthony Gonzalez",
+    "img": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+    "syn": "Miguel, anak laki-laki di Meksiko, bermimpi menjadi musisi walaupun keluarganya melarang musik dalam bentuk apa pun. Pada perayaan Día de Muertos, ia terdampar di Negeri Orang Mati dan berusaha mencari restu dari leluhurnya sebelum fajar. Di sana ia bertemu Héctor, dan perjalanan itu mengungkap rahasia keluarga. Animasi ini hangat dan penuh warna soal ingatan dan keluarga.",
+    "lb": "https://letterboxd.com/search/Coco/"
+  },
+  {
+    "id": 38,
+    "title": "Nezha: Mo tong nao hai",
+    "type": "movie",
+    "year": 2025,
+    "dir": "Yu Yang",
+    "genre": [
+      "Animation",
+      "Action"
+    ],
+    "imdb": 7.9,
+    "cast": "Lü Yanting",
+    "img": "https://m.media-amazon.com/images/M/MV5BYjIyMDc3ZmQtZTQyYy00NDhhLTlmMWEtYzM3MDYwNjRmY2NkXkEyXkFqcGc@._V1_FMjpg_UY12004_.jpg",
+    "syn": "Setelah ujian petir dari langit menghancurkan tubuh fisik Nezha dan Ao Bing, keduanya harus mencari cara agar bisa hidup kembali. Upaya pemulihan itu menyeret mereka ke dalam konflik besar dengan klan naga dan pihak surga. Sekuel animasi Tiongkok ini mengusung visual spektakuler, mitologi yang padat, dan tema tentang takdir dan jati diri.",
+    "lb": "https://letterboxd.com/search/Ne%20Zha%202/"
+  },
+  {
+    "id": 39,
+    "title": "Moana",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Ron Clements",
+    "genre": [
+      "Animation",
+      "Adventure"
+    ],
+    "imdb": 7.9,
+    "cast": "Auli'i Cravalho, Dwayne Johnson",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjI4MzU5NTExNF5BMl5BanBnXkFtZTgwNzY1MTEwMDI@._V1_.jpg",
+    "syn": "Moana, putri kepala suku di pulau Motunui, merasa terpanggil oleh lautan, sementara pulaunya mulai kehilangan hasil panen. Ia berlayar melewati samudra bersama demigod Maui untuk mengembalikan hati Te Fiti dan menyelamatkan rakyatnya. Animasi musikal ini menonjolkan budaya Polinesia, lagu-lagu yang melekat di kepala, dan pencarian jati diri.",
+    "lb": "https://letterboxd.com/search/Moana/"
+  },
+  {
+    "id": 40,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "type": "movie",
+    "year": 2023,
+    "dir": "Joaquim Dos Santos",
+    "genre": [
+      "Animation",
+      "Action"
+    ],
+    "imdb": 8.5,
+    "cast": "Shameik Moore, Hailee Steinfeld",
+    "img": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Miles Morales bertemu kembali dengan Gwen Stacy dan terseret ke dalam multiverse, tempat ia menemukan organisasi besar para Spider-People yang dipimpin Miguel O'Hara. Miles harus memilih antara mengikuti aturan yang katanya demi kebaikan semua dunia atau mengikuti jalannya sendiri. Film animasi ini terkenal dengan gaya visual yang sangat bervariasi dan emosional.",
+    "lb": "https://letterboxd.com/search/Spider-Man%3A%20Across%20the%20Spider-Verse/"
+  },
+  {
+    "id": 41,
+    "title": "The Secret World of Arrietty",
+    "type": "movie",
+    "year": 2010,
+    "dir": "Hiromasa Yonebayashi",
+    "genre": [
+      "Animation",
+      "Fantasy"
+    ],
+    "imdb": 7.6,
+    "cast": "Mirai Shida",
+    "img": "https://m.media-amazon.com/images/M/MV5BMTAxNjk3OTYyODReQTJeQWpwZ15BbWU3MDgyODY2OTY@._V1_.jpg",
+    "syn": "Arrietty adalah gadis kecil dari kaum Peminjam, makhluk mungil yang hidup diam-diam di bawah lantai rumah manusia dan hanya mengambil barang secukupnya. Ketika seorang anak laki-laki sakit bernama Shō melihatnya, aturan pertama yang dipegang keluarganya, jangan pernah ketahuan, terancam dilanggar. Film Studio Ghibli ini berjalan tenang dan lembut tentang persahabatan, ketakutan, dan keberanian.",
+    "lb": "https://letterboxd.com/search/The%20Secret%20World%20of%20Arrietty/"
+  },
+  {
+    "id": 42,
+    "title": "Kimi no Nawa",
+    "type": "movie",
+    "year": 2016,
+    "dir": "Makoto Shinkai",
+    "genre": [
+      "Animation",
+      "Romance"
+    ],
+    "imdb": 8.4,
+    "cast": "Ryûnosuke Kamiki",
+    "img": "https://m.media-amazon.com/images/M/MV5BMjI1ODZkYTgtYTY3Yy00ZTJkLWFkOTgtZDUyYWM4MzQwNjk0XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Mitsuha, gadis desa yang bosan dengan hidupnya, dan Taki, remaja Tokyo, tiba-tiba mulai bertukar tubuh secara acak. Mereka belajar hidup di kehidupan satu sama lain lewat catatan dan pesan, sampai perlahan sadar ada sesuatu yang lebih besar yang menghubungkan mereka, terkait komet yang akan lewat. Animasi romantis ini memikat lewat visual dan musiknya.",
+    "lb": "https://letterboxd.com/search/Kimi%20no%20Nawa/"
+  },
+  {
+    "id": 43,
+    "title": "Tenki No Ko",
+    "type": "movie",
+    "year": 2019,
+    "dir": "Makoto Shinkai",
+    "genre": [
+      "Animation",
+      "Romance"
+    ],
+    "imdb": 7.5,
+    "cast": "Kotaro Daigo",
+    "img": "https://m.media-amazon.com/images/M/MV5BMmJiYWI4ZjktMzgyZS00MjBiLThmOTYtZWJmOTUzOTFkMTFiXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Hodaka kabur dari rumah di pulau kecil dan terdampar di Tokyo yang selalu hujan. Ia bertemu Hina, gadis yang punya kemampuan membuat langit cerah untuk sementara. Ketika kemampuan itu dipakai makin sering, ada harga yang harus dibayar. Film Makoto Shinkai ini memadukan romansa remaja, cuaca yang tidak biasa, dan pertanyaan tentang memilih orang yang kita sayangi.",
+    "lb": "https://letterboxd.com/search/Tenki%20No%20Ko/"
+  },
+  {
+    "id": 44,
+    "title": "Suzume no Tojimari",
+    "type": "movie",
+    "year": 2022,
+    "dir": "Makoto Shinkai",
+    "genre": [
+      "Animation",
+      "Adventure"
+    ],
+    "imdb": 7.6,
+    "cast": "Nanoka Hara",
+    "img": "https://m.media-amazon.com/images/M/MV5BODhkNDhmNzktODFmMC00NDZiLWEzN2UtY2YwYzgzYTVlMWZmXkEyXkFqcGc@._V1_.jpg",
+    "syn": "Suzume, remaja SMA di Kyushu, bertemu seorang pemuda bernama Souta yang sedang mencari pintu-pintu tua. Saat Suzume tanpa sengaja membuka salah satunya, bencana mulai bocor ke dunia dan sebuah kursi kecil berubah menjadi sahabat seperjalanannya. Mereka berkeliling Jepang menutup pintu-pintu itu sambil menyelami ingatan tentang bencana dan kehilangan.",
+    "lb": "https://letterboxd.com/search/Suzume%20no%20Tojimari/"
+  },
+  {
+    "id": 45,
+    "title": "Demon Slayer: Infinity Castle",
+    "type": "movie",
+    "year": 2025,
+    "dir": "Haruo Sotozaki",
+    "genre": [
+      "Anime",
+      "Action"
+    ],
+    "imdb": 8.5,
+    "cast": "Natsuki Hanae",
+    "img": "https://m.media-amazon.com/images/M/MV5BOGQ3YWUzYjEtMTJiYy00ZjQ0LWI0YjktYjhiNGVhNGExYTM3XkEyXkFqcGc@._V1_.jpg",
+    "syn": "Setelah cliffhanger musim keempat serialnya, Tanjiro Kamado dan para Hashira terseret ke Infinity Castle, benteng labirin milik Muzan Kibutsuji yang terus mengubah bentuk. Di sana mereka menghadapi gelombang iblis dan para letnan terkuat Muzan, dengan tiap Hashira bertarung melawan lawan yang berbeda. Film aksi ini menjadi awal babak penutup dari kisah Demon Slayer.",
+    "lb": "https://letterboxd.com/search/Demon%20Slayer%3A%20Infinity%20Castle/"
+  }
+]
